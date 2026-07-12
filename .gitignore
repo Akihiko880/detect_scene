@@ -6,3 +6,6 @@ test.ipynb
 weights
 output
 config/data.json
+scene
+yolo11n.pt
+note.txt

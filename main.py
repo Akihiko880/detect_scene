@@ -2,6 +2,7 @@ from module.download_video import download_all
 from module.video_info import export_metadata
 from module.detect_scene_change import analyze_dataset
 from module.extraction_n_tracking import run_person_pipeline
+from module.detect_person import PersonDetector
 JSON_FILE = "config/data.json"
 
 def main():
@@ -10,7 +11,10 @@ def main():
     # export_metadata(JSON_FILE, "vertical")
     # analyze_dataset(JSON_FILE, "horizontal")
     # analyze_dataset(JSON_FILE, "vertical")
-    run_person_pipeline(JSON_FILE, "vertical")
-
+    # detector = PersonDetector()
+    # detector.detect_dataset(JSON_FILE, "vertical")
+    # detector.detect_dataset(JSON_FILE, "vertical")
+    run_person_pipeline(JSON_FILE, "horizontal", clips_only=True)
+    # run_person_pipeline(JSON_FILE, "vertical", clips_only=False)
 if __name__ == "__main__":
     main()

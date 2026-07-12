@@ -1,8 +1,6 @@
 from ultralytics import YOLO
 
-
 class HumanTracker:
-
     def __init__(self, weight="weights/yolo11x.pt"):
         self.model = YOLO(weight)
 

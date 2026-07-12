@@ -3,11 +3,9 @@ import json
 from pathlib import Path
 from dataclasses import dataclass
 from typing import List, Dict
-
 import numpy as np
 from sklearn.cluster import DBSCAN
 from sklearn.preprocessing import normalize
-
 
 @dataclass
 class PersonEmbedding:
@@ -15,18 +13,10 @@ class PersonEmbedding:
     frame_id: int
     embedding: np.ndarray
 
-
 class PersonCluster:
-
     def __init__( self, eps: float = 0.45, min_samples: int = 2, metric: str = "cosine", ):
-        self.cluster = DBSCAN(
-            eps=eps,
-            min_samples=min_samples,
-            metric=metric,
-        )
-
+        self.cluster = DBSCAN( eps=eps, min_samples=min_samples, metric=metric, )
     def fit(self, embeddings: List[PersonEmbedding]) -> Dict:
-
         if not embeddings: return {}
         features = np.array( [e.embedding for e in embeddings], dtype=np.float32, )
         features = normalize(features)
