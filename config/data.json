@@ -7,9 +7,10 @@
       "clips": [
         {
           "id": "clip_001",
-          "start": 235,
-          "end": 309
+          "start": 0,
+          "end": 30
         }
+       
       ]
     },
     {
