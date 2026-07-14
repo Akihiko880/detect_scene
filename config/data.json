@@ -7,10 +7,14 @@
       "clips": [
         {
           "id": "clip_001",
-          "start": 0,
-          "end": 30
+          "start": 69,
+          "end": 152
+        },
+        {
+          "id": "clip_002",
+          "start": 153,
+          "end": 234
         }
-       
       ]
     },
     {
@@ -21,7 +25,14 @@
     {
       "id": "video_003",
       "url": "https://www.youtube.com/watch?v=ktljyZlK_mY",
-      "orientation": "horizontal"
+      "orientation": "horizontal",
+      "clips": [
+        {
+          "id": "clip_002",
+          "start": 1376,
+          "end": 1527
+        }
+      ]
     },
     {
       "id": "video_004",

@@ -3,17 +3,19 @@ from module.video_info import export_metadata
 from module.detect_scene_change import analyze_dataset
 from module.extraction_n_tracking import run_person_pipeline
 from module.detect_person import PersonDetector
+from module.ana_frames import analyst_frames
 JSON_FILE = "config/data.json"
 
 def main():
     # download_all(JSON_FILE)
     # export_metadata(JSON_FILE, "horizontal")
     # export_metadata(JSON_FILE, "vertical")
-    analyze_dataset(JSON_FILE, "horizontal")
+    # analyze_dataset(JSON_FILE, "horizontal")
     # analyze_dataset(JSON_FILE, "vertical")
     # detector = PersonDetector()
     # detector.detect_dataset(JSON_FILE, "vertical")
     # detector.detect_dataset(JSON_FILE, "vertical")
+    analyst_frames(JSON_FILE, "horizontal")
     # run_person_pipeline(JSON_FILE, "horizontal", clips_only=False,export_video= True, export_preview = True, export_cropped = True)
     # run_person_pipeline(JSON_FILE, "vertical", clips_only=False)
 if __name__ == "__main__":

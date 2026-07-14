@@ -71,33 +71,42 @@ def analyze_dataset( json_file: str, orientation: str, threshold: float = 0.65, 
     else: videos = raw_data
     videos = [v for v in videos if v.get("orientation") == orientation]
     results = []
-    
     export_base_dir = DATA_DIR / "scene_frames" / orientation / method
     export_base_dir.mkdir(parents=True, exist_ok=True)
     
     for video in tqdm(videos, desc=f"Scene Detection ({orientation}) - {method.upper()}", position=0):
         video_id = video["id"]
         video_path = DATA_DIR / orientation / f"{video_id}.mp4"
-            
         clips = video.get("clips", [])
+        if not clips:
+            cap = cv2.VideoCapture(str(video_path))
+            fps = cap.get(cv2.CAP_PROP_FPS) or 30.0
+            total_frames = int(cap.get(cv2.CAP_PROP_FRAME_COUNT))
+            cap.release()
+            duration = round(total_frames / fps, 2)
+            clips = [{ "id": f"full_{video_id}", "start": 0, "end": duration }]
         video_results = { "id": video_id, "orientation": orientation, "method": method, "clips_analysis": [] }
         for clip in clips:
             clip_id = clip.get("id", f"clip_{video_id}")
             start_sec = clip.get("start", 0)
-            end_sec = clip.get("end", 0)
+            end_sec = clip.get("end", 0)           
             try:
                 scenes = detect_scene_changes( video_path, threshold=threshold, sample_every=sample_every, start_sec=start_sec, end_sec=end_sec, position=1, video_id=video_id, clip_id=clip_id, export_dir=export_base_dir, method=method )
-                clip_result = { "clip_id": clip_id, "start_sec": start_sec, "end_sec": end_sec, "scene_count": scenes["scene_count"], "scene_changes": scenes["scene_changes"],  "end_frame": scenes["end_frame"], }
+                clip_result = { "clip_id": clip_id, "start_sec": start_sec, "end_sec": end_sec, "scene_count": scenes["scene_count"], "scene_changes": scenes["scene_changes"], "end_frame": scenes["end_frame"], }
                 video_results["clips_analysis"].append(clip_result)
-            except Exception as e: 
+                
+            except Exception as e:
                 print(f"\nError processing {video_id} - {clip_id}: {e}")
+        
         scene_dir = DATA_DIR / "scene"
         scene_dir.mkdir(exist_ok=True)
-        with open(scene_dir / f"{video_id}_scenes_{method}.json", "w", encoding="utf-8") as f: 
+        with open(scene_dir / f"{video_id}_scenes_{method}.json", "w", encoding="utf-8") as f:
             json.dump(video_results, f, indent=4, ensure_ascii=False)
         results.append(video_results)
-    output = DATA_DIR / f"{orientation}_clips_scene_{method}.json"
+    
+    output = DATA_DIR / f"{orientation}_clips_scene_{method}_test1.json"
     with open(output, "w", encoding="utf-8") as f:
         json.dump({ "summary": { "orientation": orientation, "count": len(results), "threshold": threshold, "sample_every": sample_every, "method": method }, "videos": results, }, f, indent=4, ensure_ascii=False)
+    
     print(f"\nSaved JSON -> {output}")
     print(f"Saved Frames -> {export_base_dir}")

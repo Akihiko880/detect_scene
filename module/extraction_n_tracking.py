@@ -18,11 +18,7 @@ def run_person_pipeline(json_file: str, orientation: str, clips_only: bool = Fal
 
     for video_config in config["videos"]:
         if video_config["orientation"] != orientation: continue
-
-        # Kiểm tra video có clips hay không
         has_clips = "clips" in video_config and len(video_config["clips"]) > 0
-
-        # SWITCH: Lọc theo mode
         if clips_only != has_clips:
             print(f"  [SKIP] {video_config['id']} (has_clips={has_clips}, mode={mode_str})")
             continue
