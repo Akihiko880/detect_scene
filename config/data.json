@@ -1,73 +1,174 @@
 {
   "videos": [
+     {
+      "id": "video_000",
+      "url": "https://www.youtube.com/watch?v=gUFLMI0PZx4",
+      "orientation": "horizontal",
+      "clips": [
+        {
+          "id": "clip_001",
+          "start": 0,
+          "end": 119
+        }
+      ]
+    },
     {
       "id": "video_001",
       "url": "https://www.youtube.com/watch?v=xhBATIqNkUw",
       "orientation": "horizontal",
       "clips": [
+            {
+                "id": "clip_001",
+                "start": 0.0,
+                "end": 30
+            },
+            {
+                "id": "clip_002",
+                "start": 70,
+                "end": 150
+            },
+            {
+                "id": "clip_003",
+                "start": 155,
+                "end": 240
+            }
+          ]
+    },
+    {
+        "id": "video_002",
+        "url": "https://www.youtube.com/shorts/qA1rYa2-Hls",
+        "orientation": "vertical"
+    },
+    {
+        "id": "video_003",
+        "url": "https://www.youtube.com/watch?v=ktljyZlK_mY",
+        "orientation": "horizontal",
+        "clips": [
         {
-          "id": "clip_001",
-          "start": 69,
-          "end": 152
+            "id": "clip_001",
+            "start": 0.0,
+            "end": 30
         },
         {
-          "id": "clip_002",
-          "start": 153,
-          "end": 234
-        }
-      ]
-    },
-    {
-      "id": "video_002",
-      "url": "https://www.youtube.com/shorts/qA1rYa2-Hls",
-      "orientation": "vertical"
-    },
-    {
-      "id": "video_003",
-      "url": "https://www.youtube.com/watch?v=ktljyZlK_mY",
-      "orientation": "horizontal",
-      "clips": [
+            "id": "clip_002",
+            "start": 70,
+            "end": 150
+        },
         {
-          "id": "clip_002",
-          "start": 1376,
-          "end": 1527
+            "id": "clip_003",
+            "start": 155,
+            "end": 240
         }
       ]
     },
     {
-      "id": "video_004",
-      "url": "https://www.youtube.com/shorts/Df4MAa93iY8",
-      "orientation": "vertical"
+        "id": "video_004",
+        "url": "https://www.youtube.com/shorts/Df4MAa93iY8",
+        "orientation": "vertical"
     },
     {
-      "id": "video_005",
-      "url": "https://www.youtube.com/watch?v=8ujo2-gRgMg&t",
-      "orientation": "horizontal"
+        "id": "video_005",
+        "url": "https://www.youtube.com/watch?v=8ujo2-gRgMg&t",
+        "orientation": "horizontal",
+        "clips": [
+        {
+            "id": "clip_001",
+            "start": 0.0,
+            "end": 30
+        },
+        {
+            "id": "clip_002",
+            "start": 70,
+            "end": 150
+        },
+        {
+            "id": "clip_003",
+            "start": 155,
+            "end": 240
+        }
+      ]
     },
     {
-      "id": "video_006",
-      "url": "https://www.youtube.com/shorts/4uJvxVwmdx8",
-      "orientation": "vertical"
+        "id": "video_006",
+        "url": "https://www.youtube.com/shorts/4uJvxVwmdx8",
+        "orientation": "vertical"
     },
     {
-      "id": "video_007",
-      "url": "https://www.youtube.com/watch?v=A5elXsfAqDg",
-      "orientation": "horizontal"
+        "id": "video_007",
+        "url": "https://www.youtube.com/watch?v=A5elXsfAqDg",
+        "orientation": "horizontal",
+          "clips": [
+        {
+            "id": "clip_001",
+            "start": 0.0,
+            "end": 30
+        },
+        {
+            "id": "clip_002",
+            "start": 70,
+            "end": 150
+        },
+        {
+            "id": "clip_003",
+            "start": 155,
+            "end": 240
+        }
+      ]
     },
     {
-      "id": "video_008",
-      "url": "https://www.youtube.com/shorts/zu8ln6YLmX0",
-      "orientation": "vertical"
+        "id": "video_008",
+        "url": "https://www.youtube.com/shorts/zu8ln6YLmX0",
+        "orientation": "vertical"
     },
     {
-      "id": "video_009",
-      "url": "https://www.youtube.com/watch?v=aM7VXEdXM_U",
-      "orientation": "horizontal"
+        "id": "video_009",
+        "url": "https://www.youtube.com/watch?v=aM7VXEdXM_U",
+        "orientation": "horizontal",
+          "clips": [
+        {
+            "id": "clip_001",
+            "start": 0.0,
+            "end": 30
+        },
+        {
+            "id": "clip_002",
+            "start": 70,
+            "end": 150
+        },
+        {
+            "id": "clip_003",
+            "start": 155,
+            "end": 240
+        }
+      ]
     },
     {
-      "id": "video_010",
-      "url": "https://www.youtube.com/shorts/1wp23Ek5JTY",
-      "orientation": "vertical"
+        "id": "video_010",
+        "url": "https://www.youtube.com/shorts/1wp23Ek5JTY",
+        "orientation": "vertical"
+    },
+    {
+        "id": "video_011",
+        "url": "https://www.youtube.com/watch?v=7V80xR06JcM",
+        "orientation": "horizontal"
+        
+    },
+    {
+        "id": "video_012",
+        "url": "https://www.youtube.com/watch?v=4lLLIIjSFQQ",
+        "orientation": "horizontal"
+    },
+    {
+        "id": "video_013",
+        "url": "https://www.youtube.com/watch?v=EGXZc8uSUaY",
+        "orientation": "horizontal"
+    },
+    {
+        "id": "video_014",
+        "url": "https://www.youtube.com/watch?v=1vAoOiBVA6M",
+        "orientation": "horizontal"
     }
+
+        
   ]
 }
