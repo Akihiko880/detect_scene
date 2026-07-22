@@ -1,39 +1,113 @@
 {
   "videos": [
-     {
-      "id": "video_000",
-      "url": "https://www.youtube.com/watch?v=gUFLMI0PZx4",
-      "orientation": "horizontal",
-      "clips": [
-        {
-          "id": "clip_001",
-          "start": 0,
-          "end": 119
-        }
-      ]
-    },
-    {
+   {
       "id": "video_001",
       "url": "https://www.youtube.com/watch?v=xhBATIqNkUw",
       "orientation": "horizontal",
       "clips": [
-            {
-                "id": "clip_001",
-                "start": 0.0,
-                "end": 30
-            },
-            {
-                "id": "clip_002",
-                "start": 70,
-                "end": 150
-            },
-            {
-                "id": "clip_003",
-                "start": 155,
-                "end": 240
-            }
-          ]
-    },
+        {
+          "id": "clip_001",
+          "start": 28,
+          "end": 69
+        },
+        {
+          "id": "clip_002",
+          "start": 69,
+          "end": 153
+        },
+        {
+          "id": "clip_003",
+          "start": 153,
+          "end": 236
+        },
+        {
+          "id": "clip_004",
+          "start": 236,
+          "end": 308
+        },
+        {
+          "id": "clip_005",
+          "start": 308,
+          "end": 337
+        },
+        {
+          "id": "clip_006",
+          "start": 337,
+          "end":  448
+        },
+        {
+          "id": "clip_007",
+          "start": 448,
+          "end": 466
+        },
+        {
+          "id": "clip_008",
+          "start": 446,
+          "end": 535
+        },
+        {
+          "id": "clip_009",
+          "start": 535,
+          "end": 581
+        },
+        {
+          "id": "clip_010",
+          "start": 581,
+          "end": 629
+        },
+        {
+          "id": "clip_011",
+          "start": 629,
+          "end": 693
+        },
+        {
+          "id": "clip_012",
+          "start": 693,
+          "end": 744
+        },
+        {
+          "id": "clip_013",
+          "start": 744,
+          "end": 782
+        },
+        {
+          "id": "clip_014",
+          "start": 782,
+          "end": 820
+        },
+        {
+          "id": "clip_015",
+          "start": 821,
+          "end": 892
+        },
+        {
+          "id": "clip_016",
+          "start": 892,
+          "end": 947
+        },
+        {
+          "id": "clip_017",
+          "start": 947,
+          "end": 1011
+        },
+        {
+          "id": "clip_018",
+          "start": 1011,
+          "end": 1055
+        },
+        {
+          "id": "clip_019",
+          "start": 1055 ,
+          "end": 1127
+        },
+        {
+          "id": "clip_020",
+          "start": 1127,
+          "end": 1239
+        }
+      ]
+    }
+,
     {
         "id": "video_002",
         "url": "https://www.youtube.com/shorts/qA1rYa2-Hls",
@@ -167,8 +241,20 @@
         "id": "video_014",
         "url": "https://www.youtube.com/watch?v=1vAoOiBVA6M",
         "orientation": "horizontal"
-    }
-
+    },
+    {
+        "id": "video_016",
+        "url": "https://www.youtube.com/watch?v=pN4nMa0mt7g",
+        "orientation": "horizontal",
+        "clips": [
+        {
+          "id": "clip_001",
+          "start": 0,
+          "end": 45
+        }
+      ]
+    }       
+    
         
   ]
 }

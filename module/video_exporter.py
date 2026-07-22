@@ -26,30 +26,14 @@ class CropSmoother:
 
 
 class VideoExporter:
-    def __init__(
-        self,
-        output_dir: str = "output",
-        target_aspect: float = 9/16,
-        crop_smooth_alpha: float = 0.3,
-        codec: str = "mp4v"
-    ):
+    def __init__( self, output_dir: str = "output", target_aspect: float = 9/16, crop_smooth_alpha: float = 0.3, codec: str = "mp4v" ):
         self.output_dir = Path(output_dir)
         self.target_aspect = target_aspect
         self.crop_smooth_alpha = crop_smooth_alpha
         self.codec = codec
     
-    def export(
-        self,
-        video_path: Path,
-        video_id: str,
-        orientation: str,
-        fps: float,
-        clips_info: List[Dict],
-        clips_focus: Dict[str, List[Dict]],
-        planner: ShotPlanner,
-        export_preview: bool = True,
-        export_cropped: bool = True
-    ):
+    def export( self, video_path: Path, video_id: str, orientation: str, fps: float, clips_info: List[Dict], clips_focus: Dict[str, List[Dict]], planner: ShotPlanner, 
+               export_preview: bool = True, export_cropped: bool = True ):
         video_output_dir = self.output_dir / orientation / video_id
         video_output_dir.mkdir(parents=True, exist_ok=True)
         

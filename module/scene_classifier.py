@@ -92,7 +92,7 @@ class SceneClassifier:
         self._precompute_embeddings()
     
     def _precompute_embeddings(self):
-        """Pre-compute text embeddings cho từng group"""
+        """Pre-compute text embeddings cho từng group để tăng tốc độ inference"""
         self.model.eval()
         with torch.no_grad():
             for group, config in self.taxonomy.items():
@@ -100,6 +100,7 @@ class SceneClassifier:
                 inputs = self.processor(text=prompts, return_tensors="pt", padding=True)
                 text_output = self.model.get_text_features(**inputs)
                 
+                # Xử lý tương thích các phiên bản transformers khác nhau
                 if hasattr(text_output, 'pooler_output'):
                     text_features = text_output.pooler_output
                 elif hasattr(text_output, 'last_hidden_state'):
@@ -131,8 +132,11 @@ class SceneClassifier:
         return diff_score, is_new_shot
     
     def _apply_ema(self, new_scores: Dict[str, Dict[str, float]]) -> Dict[str, Dict[str, float]]:
-        """EMA smoothing - ĐẶC BIỆT cho single-label group: chỉ smooth winner"""
-        if self._ema_scores is None or self._cache["is_new_shot"]:
+        """
+        EMA smoothing + Stickiness cho single-label.
+        Giúp nhãn không bị "nhảy" liên tục giữa 2 giá trị gần bằng nhau trong cùng 1 cảnh.
+        """
+        if self._ema_scores is None:
             self._ema_scores = new_scores
             return new_scores
         
@@ -142,37 +146,31 @@ class SceneClassifier:
             mode = config.get("mode", "multi")
             
             if mode == "single":
-                # 🔴 SINGLE-LABEL: KHÔNG smooth scores raw, chỉ giữ winner cũ nếu gần bằng
-                # Lý do: softmax đã chuẩn hóa, smooth sẽ làm winner bị "dilute"
                 old_scores = self._ema_scores.get(group, {})
                 if old_scores:
                     old_winner = max(old_scores.items(), key=lambda x: x[1])
                     new_winner = max(group_scores.items(), key=lambda x: x[1])
                     
-                    # Nếu winner cũ vẫn có score cao (> 90% của winner mới) → giữ lại
-                    # Đây là cơ chế "stickiness" chống nhảy label
+                    # Cơ chế "Stickiness": Nếu winner cũ vẫn có score > 85% của winner mới, giữ lại winner cũ
+                    # Điều này chống hiện tượng model dao động nhẹ làm thay đổi nhãn liên tục
                     if old_scores.get(new_winner[0], 0) > new_winner[1] * 0.85:
-                        # Winner mới chưa thực sự vượt trội → giữ winner cũ
                         smoothed[group] = old_scores
                         continue
                 
                 smoothed[group] = group_scores
             else:
-                # 🟢 MULTI-LABEL: smooth bình thường
+                # Multi-label: smooth bình thường
                 smoothed[group] = {}
                 for prompt, new_score in group_scores.items():
                     old_score = self._ema_scores[group].get(prompt, new_score)
-                    smoothed_score = (
-                        self.ema_alpha * new_score + 
-                        (1 - self.ema_alpha) * old_score
-                    )
+                    smoothed_score = (self.ema_alpha * new_score) + ((1 - self.ema_alpha) * old_score)
                     smoothed[group][prompt] = smoothed_score
         
         self._ema_scores = smoothed
         return smoothed
     
     def _compute_raw_scores(self, frame: np.ndarray) -> Dict[str, Dict[str, float]]:
-        """Compute CLIP scores với HYBRID activation"""
+        """Compute CLIP scores với HYBRID activation (Softmax cho single, Sigmoid cho multi)"""
         inputs = self.processor(images=frame, return_tensors="pt")
         image_output = self.model.get_image_features(**inputs)
         
@@ -194,87 +192,46 @@ class SceneClassifier:
                 
                 similarity = (image_features @ text_features.T).squeeze(0)
                 
-                # 🔴 SINGLE-LABEL: softmax → 1 winner, tổng = 1.0
                 if mode == "single":
                     probs = torch.softmax(similarity, dim=0).cpu().numpy()
-                # 🟢 MULTI-LABEL: sigmoid → nhiều labels độc lập
                 else:
-                    # Scale similarity để sigmoid cho giá trị phân biệt rõ hơn
-                    # CLIP logits thường trong range [-1, 1], scale lên để sigmoid nhạy hơn
                     probs = torch.sigmoid(similarity * 2.0).cpu().numpy()
                 
                 results[group] = { prompt: float(prob) for prompt, prob in zip(prompts, probs) }
         
         return results
-    
     def classify(self, frame: np.ndarray) -> Dict[str, Dict[str, float]]:
-        """Classify với hybrid single/multi-label + temporal consistency"""
-        diff_score, is_new_shot = self._compute_frame_diff(frame)
-        
-        frame_unchanged = diff_score < self.frame_diff_threshold
-        cache_valid = ( self._cache["last_scores"] is not None and self._cache["frames_since_change"] < self.cache_ttl )
-        
-        if is_new_shot:
-            self._cache["frames_since_change"] = 0
-            self._cache["is_new_shot"] = True
-            self._ema_scores = None
-        elif frame_unchanged:
-            self._cache["frames_since_change"] += 1
-            self._cache["is_new_shot"] = False
-        else:
-            self._cache["frames_since_change"] = 0
-            self._cache["is_new_shot"] = False
-        
-        if frame_unchanged and cache_valid:
-            raw_scores = self._cache["last_scores"]
-            cache_hit = True
-        else:
-            raw_scores = self._compute_raw_scores(frame)
-            self._cache["last_scores"] = raw_scores
-            cache_hit = False
-        
+        """Classify frame hiện tại và áp dụng temporal smoothing"""
+        raw_scores = self._compute_raw_scores(frame)
         smoothed_scores = self._apply_ema(raw_scores)   
-        smoothed_scores["_meta"] = { "frame_diff": float(diff_score), "is_new_shot": is_new_shot, "cache_hit": cache_hit, "frames_since_change": self._cache["frames_since_change"] }       
         return smoothed_scores
     
     def reset(self):
-        self._cache = { "last_frame_hash": None, "last_scores": None, "frames_since_change": 0, "is_new_shot": False }
+        """
+        ⚠️ QUAN TRỌNG: Gọi hàm này khi bắt đầu một scene_id MỚI (dựa trên JSON).
+        Giúp xóa trạng thái EMA cũ, tránh việc nhãn của cảnh trước "vương" sang cảnh sau.
+        """
         self._ema_scores = None
     
     def get_tags(self, frame: np.ndarray) -> Dict[str, List[str]]:
-        """
-        Get tags - HYBRID behavior:
-        - single-label groups: trả về [winner] (1 phần tử)
-        - multi-label groups: trả về list các labels > threshold
-        """
+        """Get tags: single-label trả về [winner], multi-label trả về list > threshold"""
         scores = self.classify(frame)
         tags = {}
+        
         for group, group_scores in scores.items():
-            if group == "_meta":
-                continue
-            
             config = self.taxonomy[group]
             mode = config["mode"]
             
             if mode == "single":
-                # 🔴 SINGLE-LABEL: luôn lấy top-1 (không quan tâm threshold)
                 winner = max(group_scores.items(), key=lambda x: x[1])
                 tags[group] = [winner[0]]
-                # Lưu score của winner vào meta để debug
                 tags.setdefault("_winners", {})[group] = { "label": winner[0], "score": winner[1] }
             else:
-                # 🟢 MULTI-LABEL: filter bằng threshold
-                filtered = [
-                    prompt for prompt, score in group_scores.items()
-                    if score >= self.threshold
-                ]
-                # Sắp xếp theo score giảm dần
+                filtered = [prompt for prompt, score in group_scores.items() if score >= self.threshold]
                 filtered.sort(key=lambda p: group_scores[p], reverse=True)
                 tags[group] = filtered
         
-        tags["_meta"] = scores.get("_meta", {})
         return tags
-    
     def get_dominant_tags(self, frame: np.ndarray, top_k: int = 3) -> Dict[str, List[str]]:
         scores = self.classify(frame)
         

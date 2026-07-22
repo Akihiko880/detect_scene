@@ -8,6 +8,7 @@ from typing import List, Dict, Optional, Union
 from module.scene_classifier import SceneClassifier
 from module.shot_planner import ShotPlanner
 from module.face_detector import FaceDetector
+import numpy as np
 
 
 class FocusAnalyzer:
@@ -26,30 +27,40 @@ class FocusAnalyzer:
         """Analyze frame với editorial taxonomy + face detection"""
         h, w = frame.shape[:2]
 
-        # ✅ FIX 1: Detect faces VÀ match với persons
+        # 1. Detect faces VÀ match với persons
         faces = self.face_detector.detect(frame)
         persons = self.face_detector.match_faces_to_persons(faces, persons) if persons else []
+        
+        # ✅ KHÔNG LỌC NGƯỜI NHỎ NỮA: Giữ lại tất cả để ShotPlanner tự quyết định layout
+        # valid_persons = self._filter_significant_persons(persons) # <-- Bỏ qua bước lọc này
+        valid_persons = persons 
+        
+        num_persons = len(valid_persons)
+        print(f"analizer nhận diện được số người trong scene này là {num_persons} người")
 
-        # Step 1: Get editorial tags
+        # 2. Get editorial tags
         editorial_tags = self.scene_classifier.get_tags(frame)
         editorial_summary = self.scene_classifier.get_editorial_summary(frame)
 
-        # Step 2: Determine case
         composition_tags = editorial_tags.get("composition", [])
         program_tags = editorial_tags.get("program_type", [])
         shot_tags = editorial_tags.get("shot_type", [])
 
-        if not persons:
+        # --- TRƯỜNG HỢP 0 NGƯỜI ---
+        if num_persons == 0:
             return {
                 "case": "no_person",
                 "person": None,
+                "all_persons": [],
                 "track_id": None,
                 "bbox": None,
                 "editorial_tags": editorial_tags,
                 "editorial_summary": editorial_summary,
             }
 
-        if len(persons) == 1:
+        # --- TRƯỜNG HỢP 1 NGƯỜI ---
+        if num_persons == 1:
+            best_person = valid_persons[0]
             if any("close up" in tag for tag in shot_tags):
                 case = "single_person_close_up"
             elif any("medium" in tag for tag in shot_tags):
@@ -57,45 +68,47 @@ class FocusAnalyzer:
             else:
                 case = "single_person_wide"
 
-            best_person = persons[0]
             return {
                 "case": case,
-                "person": best_person,
+                "person": best_person,          # Vẫn là dict (1 người)
+                "all_persons": valid_persons,   # List chứa 1 người
                 "track_id": best_person["track_id"],
                 "bbox": best_person["bbox"],
                 "editorial_tags": editorial_tags,
-                "editorial_summary": editorial_summary
+                "editorial_summary": editorial_summary,
+                "_best_person": best_person     # ✅ Lưu lại để tận dụng sau này
             }
+
+        # --- TRƯỜNG HỢP >= 2 NGƯỜI ---
         else:
+            # Xác định case dựa trên tags
             if "two persons talking" in composition_tags:
-                if any("interview" in tag or "news" in tag for tag in program_tags):
+                if any("interview" in tag or "news" in tag or "podcast" in tag for tag in program_tags):
                     case = "two_hosts_interview"
                 else:
                     case = "two_persons_general"
+            elif num_persons == 2:
+                case = "two_persons_general"
             else:
                 case = "multiple_persons"
 
-            best_person = self._select_focus_person(persons, editorial_tags, frame)
+            # ✅ VẪN TÍNH TOÁN best_person (để dành cho tương lai), NHƯNG KHÔNG DÙNG NÓ ĐỂ LỌC BỎ NGƯỜI KHÁC
+            best_person = self._select_focus_person(valid_persons, editorial_tags, frame)
+            
+            # ✅ QUAN TRỌNG: Truyền LIST người vào key "person" để ShotPlanner thấy đủ số lượng
+            # Giới hạn tối đa 2 người cho key "person" để kích hoạt logic Split/Dual của ShotPlanner
+            persons_to_pass = valid_persons[:2] 
 
-            if isinstance(best_person, list):
-                return {
-                    "case": case,
-                    "person": best_person,
-                    "track_id": [p["track_id"] for p in best_person],
-                    "bbox": [p["bbox"] for p in best_person],
-                    "editorial_tags": editorial_tags,
-                    "editorial_summary": editorial_summary
-                }
-            else:
-                return {
-                    "case": case,
-                    "person": best_person,
-                    "track_id": best_person["track_id"],
-                    "bbox": best_person["bbox"],
-                    "editorial_tags": editorial_tags,
-                    "editorial_summary": editorial_summary
-                }
-
+            return {
+                "case": case,
+                "person": persons_to_pass,      # ✅ LUÔN LÀ LIST KHI >= 2 NGƯỜI
+                "all_persons": valid_persons,   # List đầy đủ tất cả người (kể cả người nhỏ)
+                "track_id": [p["track_id"] for p in persons_to_pass],
+                "bbox": [p["bbox"] for p in persons_to_pass],
+                "editorial_tags": editorial_tags,
+                "editorial_summary": editorial_summary,
+                "_best_person": best_person     # ✅ Lưu lại best person (dict hoặc list) cho tương lai
+            }
     def _select_focus_person(self, persons, editorial_tags, frame):
         """Chọn person focus dựa trên editorial tags + face info"""
         h, w = frame.shape[:2]
@@ -195,8 +208,7 @@ class FocusAnalyzer:
         
         return distance < frame_width * 0.6
 
-    def run_streaming(self, video_path: Path, fps: float, total_frames: int, 
-                      clips_info: Optional[List[Dict]] = None):
+    def run_streaming(self, video_path: Path, fps: float, total_frames: int, clips_info: Optional[List[Dict]] = None):
         """STREAMING MODE"""
         cv2.namedWindow("Focus Analyzer", cv2.WINDOW_NORMAL)
         delay = max(1, int(1000 / fps))
@@ -215,8 +227,7 @@ class FocusAnalyzer:
         h = int(cap.get(cv2.CAP_PROP_FRAME_HEIGHT))
         cap.set(cv2.CAP_PROP_POS_FRAMES, min_start_frame)
         
-        print(f"  [Detect Range] Frame {min_start_frame} → {max_end_frame} "
-              f"(bỏ qua {min_start_frame} frames đầu, {total_frames - max_end_frame} frames cuối)")
+        print(f"[Detect Range] Frame {min_start_frame} → {max_end_frame} (bỏ qua {min_start_frame} frames đầu, {total_frames - max_end_frame} frames cuối)")
         
         frame_to_clip = {}
         for clip in clips_info:
@@ -258,7 +269,13 @@ class FocusAnalyzer:
             # Vẽ
             frame = self._draw_results(frame, detections, focus_result)
             frame = planner.visualize(frame, crop_region, focus_result)
+            # 4. ✅ TẠO PREVIEW SIDE-BY-SIDE (Thay thế cho việc vẽ rời rạc cũ)
+            # Bước 4a: Vẽ bounding box và vùng crop (nét đứt) lên khung gốc
+            frame_vis = self._draw_results(frame.copy(), detections, focus_result)
+            frame_vis = planner.visualize(frame_vis, crop_region, focus_result)
             
+            # Bước 4b: Ghép khung gốc với khung thành phẩm 9:16
+            final_display = self._generate_preview_frame(frame_vis, crop_region)
             # Lưu kết quả
             if focus_result and frame_id in frame_to_clip:
                 clip_id = frame_to_clip[frame_id]
@@ -266,7 +283,7 @@ class FocusAnalyzer:
                 clips_focus[clip_id].append(focus_result)
             
             # Hiển thị
-            cv2.imshow("Focus Analyzer", frame)
+            cv2.imshow("Focus Analyzer", final_display)
             key = cv2.waitKey(delay)
             if key == ord("q"):
                 break
@@ -308,7 +325,65 @@ class FocusAnalyzer:
         cv2.destroyAllWindows()
         self.face_detector.close()
         return focus
-
+    
+    def _generate_preview_frame(self, original_frame_with_boxes: np.ndarray, crop_region) -> np.ndarray:
+        """
+        Tạo ảnh preview dạng Side-by-Side: [Gốc 16:9 có box] | [Thành phẩm 9:16]
+        """
+        h, w = original_frame_with_boxes.shape[:2]
+        
+        # Tính kích thước khung preview 9:16 dựa trên chiều cao của khung gốc
+        # Để khi ghép ngang (hstack) thì 2 khung bằng chiều cao nhau, trông rất cân đối
+        target_h = h
+        target_w = int(h * (9 / 16))
+        
+        # Tạo khung đen làm nền cho phần preview (tránh lỗi lệch kích thước)
+        preview_crop = np.zeros((target_h, target_w, 3), dtype=np.uint8)
+        
+        # --- XỬ LÝ THEO LAYOUT ---
+        if crop_region.layout == "split_vertical":
+            # Layout chia đôi: Lấy top và bottom, resize rồi ghép dọc
+            top = crop_region.top_crop
+            bot = crop_region.bottom_crop
+            
+            top_img = original_frame_with_boxes[top["y1"]:top["y2"], top["x1"]:top["x2"]]
+            bot_img = original_frame_with_boxes[bot["y1"]:bot["y2"], bot["x1"]:bot["x2"]]
+            
+            # Resize mỗi nửa chiếm 50% chiều cao của khung preview
+            top_resized = cv2.resize(top_img, (target_w, target_h // 2), interpolation=cv2.INTER_AREA)
+            bot_resized = cv2.resize(bot_img, (target_w, target_h // 2), interpolation=cv2.INTER_AREA)
+            
+            # Ghép dọc (Vertical Stack)
+            preview_crop[:target_h//2, :] = top_resized
+            preview_crop[target_h//2:, :] = bot_resized
+            
+            # Vẽ đường kẻ chia cách ở giữa để dễ nhìn
+            cv2.line(preview_crop, (0, target_h//2), (target_w, target_h//2), (255, 255, 255), 2)
+            
+        else:
+            # Layout đơn (single): Crop bình thường và resize
+            x1, y1, x2, y2 = crop_region.x1, crop_region.y1, crop_region.x2, crop_region.y2
+            cropped = original_frame_with_boxes[y1:y2, x1:x2]
+            resized = cv2.resize(cropped, (target_w, target_h), interpolation=cv2.INTER_AREA)
+            preview_crop[:, :] = resized
+        
+        # --- THÊM NHÃN (LABEL) ---
+        cv2.putText(original_frame_with_boxes, "ORIGINAL (16:9)", (15, 35), 
+                    cv2.FONT_HERSHEY_SIMPLEX, 0.8, (0, 255, 0), 2)
+        cv2.putText(preview_crop, f"PREVIEW (9:16) - {crop_region.strategy}", (15, 35), 
+                    cv2.FONT_HERSHEY_SIMPLEX, 0.7, (0, 255, 255), 2)
+        
+        # --- GHÉP NGANG (Horizontal Stack) ---
+        # Đảm bảo cả 2 đều có 3 channels (BGR)
+        if len(original_frame_with_boxes.shape) == 2:
+            original_frame_with_boxes = cv2.cvtColor(original_frame_with_boxes, cv2.COLOR_GRAY2BGR)
+            
+        final_display = np.hstack((original_frame_with_boxes, preview_crop))
+        
+        # Vẽ một đường kẻ dọc ngăn cách 2 khung cho đẹp
+        cv2.line(final_display, (w, 0), (w, h), (255, 255, 255), 3)
+        
+        return final_display
     def _draw_results(self, frame, detections, focus_result):
         """✅ FIX 3: Vẽ editorial tags - indent đúng"""
         # Vẽ tất cả detections
