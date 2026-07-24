@@ -19,75 +19,41 @@ class SceneClassifier:
         # Cache state
         self._cache = { "last_frame_hash": None, "last_scores": None, "frames_since_change": 0, "is_new_shot": False }
         self._ema_scores: Optional[Dict[str, Dict[str, float]]] = None
-        
-        # =====================================================================
-        # TAXONOMY + MODE (single-label vs multi-label)
-        # =====================================================================
-        # "single" → softmax → 1 winner duy nhất (không nhảy)
-        # "multi"  → sigmoid → nhiều labels có thể cùng đúng
-        self.taxonomy: Dict[str, Dict] = {
-            # 🔴 SINGLE-LABEL (mutually exclusive)
+
+        self.class_label: Dict[str, Dict] = {
+            # 1. Môi trường
             "environment": {
                 "mode": "single",
                 "labels": [
-                    "indoor scene", "outdoor scene", "studio setting",
-                    "stage performance", "sports field", "street view",
-                    "nature landscape", "vehicle interior"
-                ]
-            },
-            "composition": {
-                "mode": "single",
-                "labels": [
-                    "single person", "two persons talking", "group of people",
-                    "crowd scene", "no person visible", "object focus",
-                    "landscape view", "person from behind", "side profile view"
-                ]
-            },
-            "shot_type": {
-                "mode": "single",
-                "labels": [
-                    "extreme close up face", "close up portrait",
-                    "medium close up", "medium shot waist up",
-                    "long shot full body", "wide shot environment",
-                    "extreme wide shot landscape"
+                    "an indoor newsroom or broadcast tv studio with a news anchor desk and led background screen",
+                    "an actual outdoor location, natural daylight, open air, public street or real outdoor environment"
                 ]
             },
             
-            # 🟢 MULTI-LABEL (có thể cùng đúng)
-            "program_type": {
+            # 2. Bố cục & Chủ thể chính (Làm ngắn prompt Object để tăng điểm Cosine Similarity)
+            "composition": {
                 "mode": "single",
                 "labels": [
-                    "news broadcast", "interview session", "podcast recording",
-                    "conference presentation", "lecture hall", "sports event",
-                    "travel vlog", "movie scene", "advertisement",
-                    "concert performance", "documentary footage", "game show",
-                    "business presentation", "social media content",
-                    "cooking show", "fashion show", "political debate",
-                    "press conference"
+                    "a close-up shot focused on objects, machinery, equipment, signs, products or documents without main people",
+                    "a shot of landscape, building, architecture or outdoor environment without main people",
+                    "a shot of a single main speaker or presenter talking to camera",
+                    "a shot of a main speaker in front of a newsroom display screen",
+                    "a shot of two main people interviewing or talking together",
+                    "a scene with a group of people, crowd or audience",
+                    "an abstract, blurry or unrecognizable frame"
                 ]
             },
-            "editorial_purpose": {
+
+            # 3. Góc quay (Phục vụ bắt Unknown)
+            "shot_type": {
                 "mode": "single",
                 "labels": [
-                    "person talking speaking", "demonstration showing",
-                    "action movement", "reaction response",
-                    "celebration moment", "performance stage",
-                    "scenery view", "transition scene", "b-roll footage",
-                    "interview question", "presentation slide"
-                ]
-            },
-            "scene_attributes": {
-                "mode": "single",
-                "labels": [
-                    "static camera", "moving camera", "fast motion action",
-                    "low light dark", "bright lighting", "crowded space",
-                    "occluded view", "back view person", "side view person",
-                    "high emotion", "professional setting", "casual setting"
+                    "a standard medium shot, waist-up or full body view of people",
+                    "an extreme close-up shot focused only on body parts like eyes or hands",
+                    "an extreme long shot where people are tiny or barely visible"
                 ]
             }
         }
-        
-        # Pre-compute text embeddings
         self.text_embeddings = {}
         self._precompute_embeddings()
     
@@ -95,7 +61,7 @@ class SceneClassifier:
         """Pre-compute text embeddings cho từng group để tăng tốc độ inference"""
         self.model.eval()
         with torch.no_grad():
-            for group, config in self.taxonomy.items():
+            for group, config in self.class_label.items():
                 prompts = config["labels"]
                 inputs = self.processor(text=prompts, return_tensors="pt", padding=True)
                 text_output = self.model.get_text_features(**inputs)
@@ -132,32 +98,41 @@ class SceneClassifier:
         return diff_score, is_new_shot
     
     def _apply_ema(self, new_scores: Dict[str, Dict[str, float]]) -> Dict[str, Dict[str, float]]:
-        """
-        EMA smoothing + Stickiness cho single-label.
-        Giúp nhãn không bị "nhảy" liên tục giữa 2 giá trị gần bằng nhau trong cùng 1 cảnh.
-        """
         if self._ema_scores is None:
             self._ema_scores = new_scores
             return new_scores
         
         smoothed = {}
         for group, group_scores in new_scores.items():
-            config = self.taxonomy.get(group, {})
+            config = self.class_label.get(group, {})
             mode = config.get("mode", "multi")
             
             if mode == "single":
                 old_scores = self._ema_scores.get(group, {})
-                if old_scores:
-                    old_winner = max(old_scores.items(), key=lambda x: x[1])
-                    new_winner = max(group_scores.items(), key=lambda x: x[1])
-                    
-                    # Cơ chế "Stickiness": Nếu winner cũ vẫn có score > 85% của winner mới, giữ lại winner cũ
-                    # Điều này chống hiện tượng model dao động nhẹ làm thay đổi nhãn liên tục
-                    if old_scores.get(new_winner[0], 0) > new_winner[1] * 0.85:
-                        smoothed[group] = old_scores
-                        continue
                 
-                smoothed[group] = group_scores
+                # Khởi tạo giá trị trễ nhãn
+                # stickiness_factor: 1.0 (mặc định cũ) -> 1.5 (lỳ hơn) -> 2.0 (cực kỳ lỳ)
+                # Tăng giá trị này sẽ làm model khó đổi nhãn
+                stickiness_factor = 2.0 
+
+                smoothed[group] = {}
+                for prompt, new_score in group_scores.items():
+                    old_score = old_scores.get(prompt, 0)
+                    
+                    # Áp dụng cơ chế trễ (Hysteresis): 
+                    # Nhãn cũ phải có điểm số cực cao mới được giữ lại
+                    # HOẶC nhãn mới phải có điểm số vượt trội (gấp nhiều lần) nhãn cũ mới được đổi.
+                    # Công thức này có nghĩa: nhãn mới * stickiness > nhãn cũ thì mới update mạnh
+                    weighted_update = self.ema_alpha * (new_score * stickiness_factor)
+                    retained_memory = (1 - self.ema_alpha) * old_score
+                    
+                    smoothed_score = weighted_update + retained_memory
+                    smoothed[group][prompt] = smoothed_score
+                    
+                # Chuẩn hóa lại sau khi áp dụng trễ
+                total = sum(smoothed[group].values())
+                for prompt in smoothed[group]:
+                    smoothed[group][prompt] /= (total + 1e-9)
             else:
                 # Multi-label: smooth bình thường
                 smoothed[group] = {}
@@ -165,7 +140,7 @@ class SceneClassifier:
                     old_score = self._ema_scores[group].get(prompt, new_score)
                     smoothed_score = (self.ema_alpha * new_score) + ((1 - self.ema_alpha) * old_score)
                     smoothed[group][prompt] = smoothed_score
-        
+
         self._ema_scores = smoothed
         return smoothed
     
@@ -186,7 +161,7 @@ class SceneClassifier:
         results = {}
         with torch.no_grad():
             for group, text_features in self.text_embeddings.items():
-                config = self.taxonomy[group]
+                config = self.class_label[group]
                 mode = config["mode"]
                 prompts = config["labels"]
                 
@@ -200,12 +175,13 @@ class SceneClassifier:
                 results[group] = { prompt: float(prob) for prompt, prob in zip(prompts, probs) }
         
         return results
+    # module/scene_classifier.py
+
     def classify(self, frame: np.ndarray) -> Dict[str, Dict[str, float]]:
         """Classify frame hiện tại và áp dụng temporal smoothing"""
         raw_scores = self._compute_raw_scores(frame)
-        smoothed_scores = self._apply_ema(raw_scores)   
-        return smoothed_scores
-    
+        return self._apply_ema(raw_scores)
+
     def reset(self):
         """
         ⚠️ QUAN TRỌNG: Gọi hàm này khi bắt đầu một scene_id MỚI (dựa trên JSON).
@@ -219,7 +195,7 @@ class SceneClassifier:
         tags = {}
         
         for group, group_scores in scores.items():
-            config = self.taxonomy[group]
+            config = self.class_label[group]
             mode = config["mode"]
             
             if mode == "single":
@@ -240,7 +216,7 @@ class SceneClassifier:
             if group == "_meta":
                 continue
             
-            config = self.taxonomy[group]
+            config = self.class_label[group]
             mode = config["mode"]
             
             if mode == "single":

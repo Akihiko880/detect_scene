@@ -6,7 +6,6 @@ from tqdm import tqdm
 from ultralytics import YOLO
 from typing import List, Dict, Optional, Union
 from module.scene_classifier import SceneClassifier
-from module.shot_planner import ShotPlanner
 from module.face_detector import FaceDetector
 import numpy as np
 
@@ -30,9 +29,6 @@ class FocusAnalyzer:
         # 1. Detect faces VÀ match với persons
         faces = self.face_detector.detect(frame)
         persons = self.face_detector.match_faces_to_persons(faces, persons) if persons else []
-        
-        # ✅ KHÔNG LỌC NGƯỜI NHỎ NỮA: Giữ lại tất cả để ShotPlanner tự quyết định layout
-        # valid_persons = self._filter_significant_persons(persons) # <-- Bỏ qua bước lọc này
         valid_persons = persons 
         
         num_persons = len(valid_persons)
@@ -94,9 +90,7 @@ class FocusAnalyzer:
 
             # ✅ VẪN TÍNH TOÁN best_person (để dành cho tương lai), NHƯNG KHÔNG DÙNG NÓ ĐỂ LỌC BỎ NGƯỜI KHÁC
             best_person = self._select_focus_person(valid_persons, editorial_tags, frame)
-            
-            # ✅ QUAN TRỌNG: Truyền LIST người vào key "person" để ShotPlanner thấy đủ số lượng
-            # Giới hạn tối đa 2 người cho key "person" để kích hoạt logic Split/Dual của ShotPlanner
+
             persons_to_pass = valid_persons[:2] 
 
             return {
@@ -237,18 +231,13 @@ class FocusAnalyzer:
         pbar = tqdm(range(min_start_frame, max_end_frame), 
                     desc=video_path.stem, total=max_end_frame - min_start_frame)
         
-        planner = ShotPlanner(frame_width=w, frame_height=h, enable_visualization=True)
-        
         for frame_id in pbar:
             ret, frame = cap.read()
             if not ret:
                 break
             
             # Detect persons
-            results = self.model.track(
-                frame, persist=True, tracker=self.tracker, 
-                classes=[0], conf=self.conf, verbose=False
-            )
+            results = self.model.track( frame, persist=True, tracker=self.tracker, classes=[0], conf=self.conf, verbose=False )
             detections = []
             if results[0].boxes is not None:
                 for box in results[0].boxes:
@@ -262,20 +251,7 @@ class FocusAnalyzer:
             
             # Analyze (bao gồm face detection bên trong)
             focus_result = self.analyze(frame, detections)
-            
-            # Plan crop
-            crop_region = planner.plan_crop(focus_result)
-            
-            # Vẽ
-            frame = self._draw_results(frame, detections, focus_result)
-            frame = planner.visualize(frame, crop_region, focus_result)
-            # 4. ✅ TẠO PREVIEW SIDE-BY-SIDE (Thay thế cho việc vẽ rời rạc cũ)
-            # Bước 4a: Vẽ bounding box và vùng crop (nét đứt) lên khung gốc
-            frame_vis = self._draw_results(frame.copy(), detections, focus_result)
-            frame_vis = planner.visualize(frame_vis, crop_region, focus_result)
-            
-            # Bước 4b: Ghép khung gốc với khung thành phẩm 9:16
-            final_display = self._generate_preview_frame(frame_vis, crop_region)
+            frame = self._draw_results(frame, detections, focus_result)           
             # Lưu kết quả
             if focus_result and frame_id in frame_to_clip:
                 clip_id = frame_to_clip[frame_id]
@@ -283,7 +259,7 @@ class FocusAnalyzer:
                 clips_focus[clip_id].append(focus_result)
             
             # Hiển thị
-            cv2.imshow("Focus Analyzer", final_display)
+            cv2.imshow("Focus Analyzer", frame)
             key = cv2.waitKey(delay)
             if key == ord("q"):
                 break
@@ -331,9 +307,6 @@ class FocusAnalyzer:
         Tạo ảnh preview dạng Side-by-Side: [Gốc 16:9 có box] | [Thành phẩm 9:16]
         """
         h, w = original_frame_with_boxes.shape[:2]
-        
-        # Tính kích thước khung preview 9:16 dựa trên chiều cao của khung gốc
-        # Để khi ghép ngang (hstack) thì 2 khung bằng chiều cao nhau, trông rất cân đối
         target_h = h
         target_w = int(h * (9 / 16))
         
@@ -448,8 +421,7 @@ class FocusAnalyzer:
             y_offset = 100
             
             # ✅ FIX 3: Vòng for nằm TRONG if focus_result
-            for group in ["environment", "composition", "shot_type", 
-                          "program_type", "editorial_purpose", "scene_attributes"]:
+            for group in ["environment", "composition", "shot_type", "program_type", "editorial_purpose", "scene_attributes"]:
                 group_tags = tags.get(group, [])
                 if not group_tags:
                     continue

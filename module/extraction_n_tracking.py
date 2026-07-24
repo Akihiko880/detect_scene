@@ -63,7 +63,9 @@ def run_person_pipeline(json_file: str, orientation: str, clips_only: bool = Fal
         print(f"  Số clips cần xử lý: {len(clips_info)}")
 
         # Chạy Focus Analyzer
+        print("Before analyzer")
         clips_focus = analyzer.run_streaming(video_path, fps, total_frames, clips_info)
+        print("After analyzer")
         video_result = {"id": video_id, "fps": fps, "width": width, "height": height, "clips": []}
 
         for clip_info in clips_info:
