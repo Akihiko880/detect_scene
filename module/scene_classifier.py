@@ -26,11 +26,11 @@ class SceneClassifier:
                 "mode": "single",
                 "labels": [
                     "an indoor newsroom or broadcast tv studio with a news anchor desk and led background screen",
-                    "an actual outdoor location, natural daylight, open air, public street or real outdoor environment"
+                    "an actual outdoor location, natural daylight, open air, public street or real outdoor environment",
+                    "a shot focused on objects, slides, products, or scenery where environment dominates"
                 ]
             },
-            
-            # 2. Bố cục & Chủ thể chính (Làm ngắn prompt Object để tăng điểm Cosine Similarity)
+
             "composition": {
                 "mode": "single",
                 "labels": [
@@ -42,16 +42,6 @@ class SceneClassifier:
                     "a scene with a group of people, crowd or audience",
                     "an abstract, blurry or unrecognizable frame"
                 ]
-            },
-
-            # 3. Góc quay (Phục vụ bắt Unknown)
-            "shot_type": {
-                "mode": "single",
-                "labels": [
-                    "a standard medium shot, waist-up or full body view of people",
-                    "an extreme close-up shot focused only on body parts like eyes or hands",
-                    "an extreme long shot where people are tiny or barely visible"
-                ]
             }
         }
         self.text_embeddings = {}
@@ -62,19 +52,46 @@ class SceneClassifier:
         self.model.eval()
         with torch.no_grad():
             for group, config in self.class_label.items():
-                prompts = config["labels"]
-                inputs = self.processor(text=prompts, return_tensors="pt", padding=True)
+                labels = config["labels"]
+                print("=" * 80)
+                print(f"Group: {group}")
+                print(f"Number of prompts: {len(labels)}")
+                print()
+                inputs = self.processor(text=labels, return_tensors="pt", padding=True)
+                print("Processor output")
+                print(type(inputs))
+                print(inputs.keys())
+                print()
+                print("input_ids")
+                print(type(inputs["input_ids"]))
+                print("shape :", inputs["input_ids"].shape)
+                print("dtype :", inputs["input_ids"].dtype)
+                print(inputs["input_ids"])
+                print()
+
+                print("attention_mask")
+                print(type(inputs["attention_mask"]))
+                print("shape :", inputs["attention_mask"].shape)
+                print("dtype :", inputs["attention_mask"].dtype)
+                print(inputs["attention_mask"])
+                print()
                 text_output = self.model.get_text_features(**inputs)
+                print("Raw text features")
+                print(type(text_output))
+                print(text_output)
                 
-                # Xử lý tương thích các phiên bản transformers khác nhau
-                if hasattr(text_output, 'pooler_output'):
-                    text_features = text_output.pooler_output
-                elif hasattr(text_output, 'last_hidden_state'):
-                    text_features = text_output.last_hidden_state[:, 0, :]
-                else:
-                    text_features = text_output
+                print(text_output[:2])      
+                print()
+                if hasattr(text_output, 'pooler_output'): text_features = text_output.pooler_output
+                elif hasattr(text_output, 'last_hidden_state'): text_features = text_output.last_hidden_state[:, 0, :]
+                else: text_features = text_output
                 
                 text_features = text_features / text_features.norm(dim=-1, keepdim=True)
+                print("Normalized text features")
+                print("shape :", text_features.shape)
+                print("dtype :", text_features.dtype)
+                print("Norm :", text_features.norm(dim=-1))
+                print()
                 self.text_embeddings[group] = text_features
     
     def _compute_frame_hash(self, frame: np.ndarray) -> np.ndarray:
@@ -109,20 +126,12 @@ class SceneClassifier:
             
             if mode == "single":
                 old_scores = self._ema_scores.get(group, {})
-                
-                # Khởi tạo giá trị trễ nhãn
-                # stickiness_factor: 1.0 (mặc định cũ) -> 1.5 (lỳ hơn) -> 2.0 (cực kỳ lỳ)
-                # Tăng giá trị này sẽ làm model khó đổi nhãn
                 stickiness_factor = 2.0 
 
                 smoothed[group] = {}
                 for prompt, new_score in group_scores.items():
                     old_score = old_scores.get(prompt, 0)
-                    
-                    # Áp dụng cơ chế trễ (Hysteresis): 
-                    # Nhãn cũ phải có điểm số cực cao mới được giữ lại
-                    # HOẶC nhãn mới phải có điểm số vượt trội (gấp nhiều lần) nhãn cũ mới được đổi.
-                    # Công thức này có nghĩa: nhãn mới * stickiness > nhãn cũ thì mới update mạnh
+
                     weighted_update = self.ema_alpha * (new_score * stickiness_factor)
                     retained_memory = (1 - self.ema_alpha) * old_score
                     
@@ -164,19 +173,12 @@ class SceneClassifier:
                 config = self.class_label[group]
                 mode = config["mode"]
                 prompts = config["labels"]
-                
                 similarity = (image_features @ text_features.T).squeeze(0)
-                
-                if mode == "single":
-                    probs = torch.softmax(similarity, dim=0).cpu().numpy()
-                else:
-                    probs = torch.sigmoid(similarity * 2.0).cpu().numpy()
-                
+                if mode == "single": probs = torch.softmax(similarity, dim=0).cpu().numpy()
+                else: probs = torch.sigmoid(similarity * 2.0).cpu().numpy()
                 results[group] = { prompt: float(prob) for prompt, prob in zip(prompts, probs) }
         
         return results
-    # module/scene_classifier.py
-
     def classify(self, frame: np.ndarray) -> Dict[str, Dict[str, float]]:
         """Classify frame hiện tại và áp dụng temporal smoothing"""
         raw_scores = self._compute_raw_scores(frame)
@@ -245,8 +247,7 @@ class SceneClassifier:
         tags = self.get_dominant_tags(frame, top_k=1)
         
         summary_parts = []
-        for group in ["environment", "program_type", "composition", 
-                      "shot_type", "editorial_purpose"]:
+        for group in ["environment", "program_type", "composition", "shot_type", "editorial_purpose"]:
             if tags.get(group):
                 # Lấy label đầu (winner cho single-label, top-1 cho multi-label)
                 label = tags[group][0]
