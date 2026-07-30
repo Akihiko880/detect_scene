@@ -3,7 +3,7 @@ import numpy as np
 from collections import deque
 from pathlib import Path
 
-from scenedetect.detector import SceneDetector
+from scenedetect import SceneDetector
 from scenedetect.scene_manager import SceneManager
 from scenedetect.backends.opencv import VideoStreamCv2
 from scenedetect.frame_timecode import FrameTimecode

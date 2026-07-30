@@ -1,8 +1,12 @@
 import json
 from pathlib import Path
 import cv2
+from sympy import fps
 from .focus_analyzer import FocusAnalyzer
-from collections import Counter
+def seconds_to_timecode(seconds: float) -> str:
+    m = int(seconds // 60)
+    s = seconds % 60
+    return f"{m:02d}:{s:05.2f}"
 def run_person_pipeline(json_file: str, orientation: str, clips_only: bool = False):
     mode_str = "CÓ clips" if clips_only else "KHÔNG CÓ clips"
     print(f"\n{'='*60}")
@@ -20,14 +24,12 @@ def run_person_pipeline(json_file: str, orientation: str, clips_only: bool = Fal
             continue
             
         has_clips = "clips" in video_config and len(video_config["clips"]) > 0
-        if clips_only != has_clips:
-            continue
-
+        if clips_only != has_clips: continue
         video_id = video_config["id"] 
         video_path = Path("data") / orientation / f"{video_id}.mp4"
 
         if not video_path.exists():
-            print(f"  [⚠️ WARNING] Video không tồn tại: {video_path}")
+            print(f"  Video không tồn tại: {video_path}")
             continue
 
         # Đọc metadata video
@@ -78,38 +80,18 @@ def run_person_pipeline(json_file: str, orientation: str, clips_only: bool = Fal
                     global_start = clip_start_frame + scene["start_frame"]
                     global_end = min(clip_start_frame + scene["end_frame"], clip_end_frame)
                     if global_start < global_end:  
-                        clip_scenes.append({ 
-                            "scene_id": scene.get("shot_id", len(clip_scenes) + 1), 
-                            "start_frame": global_start, 
-                            "end_frame": global_end 
-                        })
-                
+                        clip_scenes.append({ "scene_id": scene.get("shot_id", len(clip_scenes) + 1), "start_frame": global_start, "end_frame": global_end })
                 if not clip_scenes:
                     clip_scenes = [{ "scene_id": 1, "start_frame": clip_start_frame, "end_frame": clip_end_frame }]
                     
-                clips_info.append({ 
-                    "id": clip_id, 
-                    "start_frame": clip_start_frame, 
-                    "end_frame": clip_end_frame, 
-                    "start_time": clip["start"], 
-                    "end_time": clip["end"], 
-                    "scenes": clip_scenes 
-                })
+                clips_info.append({ "id": clip_id, "start_frame": clip_start_frame, 
+                                   "end_frame": clip_end_frame, "start_time": clip["start"], 
+                                   "end_time": clip["end"], "scenes": clip_scenes })
         else: 
             global_scenes = clip_scenes_map.get("__global__", [])
             fallback_scenes = [{"scene_id": i + 1, "start_frame": s["start_frame"], "end_frame": s["end_frame"]} for i, s in enumerate(global_scenes)] if global_scenes else []
-            clips_info = [{ 
-                "id": "full_video", 
-                "start_frame": 0, 
-                "end_frame": total_frames, 
-                "start_time": 0.0, 
-                "end_time": total_frames / fps, 
-                "scenes": fallback_scenes 
-            }]
-            
-        # ==========================================
-        # 1. CHẠY FOCUS ANALYZER (CHỈ PHÂN TÍCH)
-        # ==========================================
+            clips_info = [{ "id": "full_video", "start_frame": 0, "end_frame": total_frames, "start_time": 0.0, "end_time": total_frames / fps, "scenes": fallback_scenes }]
+
         print("  [⚙️ INFO] Đang chạy Focus Analyzer (AI Analysis)...")
         clips_focus = analyzer.run_streaming(video_path, total_frames, clips_info) 
         
@@ -127,9 +109,7 @@ def run_person_pipeline(json_file: str, orientation: str, clips_only: bool = Fal
             export_clip_json( video_id=video_id, clip_info=clip_info, focus_data=focus, fps=fps, output_dir="output/scene_analysis" )
             print(f"\n  [📊 Export Clip JSON]")
             video_result["clips"].append({ "id": clip_id, "start_time": clip_info["start_time"], "end_time": clip_info["end_time"], "start_frame": clip_info["start_frame"], "end_frame": clip_info["end_frame"], "focus": focus })
-        # ==========================================
-        # 2. EXPORT SUMMARY TỔNG HỢP (CUỐI CÙNG)
-        # ==========================================
+
         print(f"\n  [📊 Export Summary JSON]")
         video_result["orientation"] = orientation  
         summary_path = export_summary_json( video_result=video_result, output_dir="output/scene_analysis" )
@@ -161,13 +141,14 @@ def export_clip_json(video_id: str, clip_info: dict, focus_data: list, fps: floa
         scene_class = scene_focus.get("scene_class", "Unknown")
         
         # Tính thời gian
-        start_time_sec = int(start_frame / fps) if fps > 0 else 0
-        end_time_sec = int(end_frame / fps) if fps > 0 else 0
+        start_time_sec = round(start_frame / fps, 2) if fps > 0 else 0.0
+        end_time_sec = round(end_frame / fps, 2) if fps > 0 else 0.0
         
         # Format end_time thành string (timecode)
-        end_time_str = f"{end_time_sec // 60:02d}:{end_time_sec % 60:02d}"
+        start_time_str = seconds_to_timecode(start_time_sec)
+        end_time_str = seconds_to_timecode(end_time_sec)
         
-        scene_obj = { "shot_id": scene_id, "clip_id": clip_id, "start_frame": start_frame, "end_frame": end_frame, "start_time": start_time_sec, "end_time": end_time_str, "scene_class": scene_class }
+        scene_obj = { "shot_id": scene_id, "clip_id": clip_id, "start_frame": start_frame, "end_frame": end_frame, "start_time": start_time_str, "end_time": end_time_str, "scene_class": scene_class }
         scenes_list.append(scene_obj)
     
     # Xuất file JSON cho clip này
@@ -201,16 +182,17 @@ def export_summary_json(video_result: dict, output_dir: str) -> str:
             end_frame = scene_focus.get("end_frame", 0)
             scene_class = scene_focus.get("scene_class", "Unknown")
             
-            start_time_sec = int(start_frame / fps) if fps > 0 else 0
-            end_time_sec = int(end_frame / fps) if fps > 0 else 0
-            end_time_str = f"{end_time_sec // 60:02d}:{end_time_sec % 60:02d}"
+            start_time_sec = round(start_frame / fps, 2) if fps > 0 else 0.0
+            end_time_sec = round(end_frame / fps, 2) if fps > 0 else 0.0
+            start_time_str = seconds_to_timecode(start_time_sec)
+            end_time_str = seconds_to_timecode(end_time_sec)
             
             scene_obj = {
                 "shot_id": scene_id,
                 "clip_id": clip_id,
                 "start_frame": start_frame,
                 "end_frame": end_frame,
-                "start_time": start_time_sec,
+                "start_time": start_time_str,
                 "end_time": end_time_str,
                 "scene_class": scene_class
             }
