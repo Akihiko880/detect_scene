@@ -2,7 +2,7 @@ from module.download_video import download_all
 from module.video_info import export_metadata
 from module.detect_scene_change import run_scene_detect
 from module.extraction_n_tracking import run_person_pipeline
-from module.detect_person import PersonDetector
+# from module.detect_person import PersonDetector
 from module.ana_frames import analyst_frames
 JSON_FILE = "config/data.json"
 

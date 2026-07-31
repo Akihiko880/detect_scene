@@ -5,7 +5,6 @@ import torch
 import numpy as np
 import cv2
 
-
 class SceneClassifier:
     def __init__( self, threshold: float = 0.3, frame_diff_threshold: float = 0.05, shot_threshold: float = 0.3, ema_alpha: float = 0.4, cache_ttl: int = 5 ):
         self.model = CLIPModel.from_pretrained("openai/clip-vit-base-patch32")
@@ -15,22 +14,19 @@ class SceneClassifier:
         self.shot_threshold = shot_threshold
         self.ema_alpha = ema_alpha
         self.cache_ttl = cache_ttl
-        
-        # Cache state
         self._cache = { "last_frame_hash": None, "last_scores": None, "frames_since_change": 0, "is_new_shot": False }
         self._ema_scores: Optional[Dict[str, Dict[str, float]]] = None
 
         self.class_label: Dict[str, Dict] = {
             # 1. Môi trường
             "environment": {
-                "mode": "single",
-                "labels": [
-                    "an indoor newsroom or broadcast tv studio with a news anchor desk and led background screen",
-                    "an actual outdoor location, natural daylight, open air, public street or real outdoor environment",
-                    "a shot focused on objects, slides, products, or scenery where environment dominates"
-                ]
-            },
-
+            "mode": "single",
+            "labels": [
+                "a photo of an indoor TV newsroom studio with desk and display screens",
+                "a photo of an outdoor location in natural daylight on a public street",
+                "a close-up photo of product, object, or document details without background"
+            ]
+        },
             "composition": {
                 "mode": "single",
                 "labels": [

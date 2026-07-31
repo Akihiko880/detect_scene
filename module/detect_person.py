@@ -2,7 +2,7 @@ from ultralytics import YOLO
 import cv2
 from pathlib import Path
 from module.load_data import load_videos
-from module.focus_analyzer import FocusAnalyzer
+from module.detected_person import FocusAnalyzer
 DATA_DIR = Path("data")
 
 class PersonDetector:
