@@ -1,0 +1,464 @@
+[
+  {
+    "case": "no_person",
+    "sub_case": "object_focus",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 0,
+    "all_persons": [],
+    "frame_number": 696
+  },
+  {
+    "case": "no_person",
+    "sub_case": "object_focus",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 0,
+    "all_persons": [],
+    "frame_number": 697
+  },
+  {
+    "case": "no_person",
+    "sub_case": "object_focus",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 0,
+    "all_persons": [],
+    "frame_number": 698
+  },
+  {
+    "case": "no_person",
+    "sub_case": "object_focus",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 0,
+    "all_persons": [],
+    "frame_number": 699
+  },
+  {
+    "case": "no_person",
+    "sub_case": "object_focus",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 0,
+    "all_persons": [],
+    "frame_number": 700
+  },
+  {
+    "case": "no_person",
+    "sub_case": "object_focus",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 0,
+    "all_persons": [],
+    "frame_number": 701
+  },
+  {
+    "case": "no_person",
+    "sub_case": "object_focus",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 0,
+    "all_persons": [],
+    "frame_number": 702
+  },
+  {
+    "case": "no_person",
+    "sub_case": "object_focus",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 0,
+    "all_persons": [],
+    "frame_number": 703
+  },
+  {
+    "case": "no_person",
+    "sub_case": "object_focus",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 0,
+    "all_persons": [],
+    "frame_number": 704
+  },
+  {
+    "case": "no_person",
+    "sub_case": "object_focus",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 0,
+    "all_persons": [],
+    "frame_number": 705
+  },
+  {
+    "case": "no_person",
+    "sub_case": "object_focus",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 0,
+    "all_persons": [],
+    "frame_number": 706
+  },
+  {
+    "case": "no_person",
+    "sub_case": "object_focus",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 0,
+    "all_persons": [],
+    "frame_number": 707
+  },
+  {
+    "case": "no_person",
+    "sub_case": "object_focus",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 0,
+    "all_persons": [],
+    "frame_number": 708
+  },
+  {
+    "case": "no_person",
+    "sub_case": "object_focus",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 0,
+    "all_persons": [],
+    "frame_number": 709
+  },
+  {
+    "case": "no_person",
+    "sub_case": "object_focus",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 0,
+    "all_persons": [],
+    "frame_number": 710
+  },
+  {
+    "case": "no_person",
+    "sub_case": "object_focus",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 0,
+    "all_persons": [],
+    "frame_number": 711
+  },
+  {
+    "case": "no_person",
+    "sub_case": "object_focus",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 1,
+    "all_persons": [
+      {
+        "bbox": [
+          1,
+          255,
+          1301,
+          958
+        ],
+        "score": 0.8134645223617554
+      }
+    ],
+    "frame_number": 712
+  },
+  {
+    "case": "no_person",
+    "sub_case": "object_focus",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 0,
+    "all_persons": [],
+    "frame_number": 713
+  },
+  {
+    "case": "no_person",
+    "sub_case": "object_focus",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 0,
+    "all_persons": [],
+    "frame_number": 714
+  },
+  {
+    "case": "no_person",
+    "sub_case": "object_focus",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 0,
+    "all_persons": [],
+    "frame_number": 715
+  },
+  {
+    "case": "no_person",
+    "sub_case": "object_focus",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 0,
+    "all_persons": [],
+    "frame_number": 716
+  },
+  {
+    "case": "no_person",
+    "sub_case": "object_focus",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 0,
+    "all_persons": [],
+    "frame_number": 717
+  },
+  {
+    "case": "no_person",
+    "sub_case": "object_focus",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 0,
+    "all_persons": [],
+    "frame_number": 718
+  },
+  {
+    "case": "no_person",
+    "sub_case": "object_focus",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 0,
+    "all_persons": [],
+    "frame_number": 719
+  },
+  {
+    "case": "no_person",
+    "sub_case": "object_focus",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 1,
+    "all_persons": [
+      {
+        "bbox": [
+          0,
+          273,
+          1308,
+          963
+        ],
+        "score": 0.8433621525764465
+      }
+    ],
+    "frame_number": 720
+  },
+  {
+    "case": "no_person",
+    "sub_case": "object_focus",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 0,
+    "all_persons": [],
+    "frame_number": 721
+  },
+  {
+    "case": "no_person",
+    "sub_case": "object_focus",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 0,
+    "all_persons": [],
+    "frame_number": 722
+  },
+  {
+    "case": "no_person",
+    "sub_case": "object_focus",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 0,
+    "all_persons": [],
+    "frame_number": 723
+  },
+  {
+    "case": "no_person",
+    "sub_case": "object_focus",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 0,
+    "all_persons": [],
+    "frame_number": 724
+  },
+  {
+    "case": "no_person",
+    "sub_case": "object_focus",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 0,
+    "all_persons": [],
+    "frame_number": 725
+  },
+  {
+    "case": "no_person",
+    "sub_case": "object_focus",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 0,
+    "all_persons": [],
+    "frame_number": 726
+  },
+  {
+    "case": "no_person",
+    "sub_case": "object_focus",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 0,
+    "all_persons": [],
+    "frame_number": 727
+  },
+  {
+    "case": "no_person",
+    "sub_case": "object_focus",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 0,
+    "all_persons": [],
+    "frame_number": 728
+  },
+  {
+    "case": "no_person",
+    "sub_case": "object_focus",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 0,
+    "all_persons": [],
+    "frame_number": 729
+  },
+  {
+    "case": "no_person",
+    "sub_case": "object_focus",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 0,
+    "all_persons": [],
+    "frame_number": 730
+  },
+  {
+    "case": "no_person",
+    "sub_case": "object_focus",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 0,
+    "all_persons": [],
+    "frame_number": 731
+  },
+  {
+    "case": "no_person",
+    "sub_case": "object_focus",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 0,
+    "all_persons": [],
+    "frame_number": 732
+  },
+  {
+    "case": "no_person",
+    "sub_case": "object_focus",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 0,
+    "all_persons": [],
+    "frame_number": 733
+  },
+  {
+    "case": "no_person",
+    "sub_case": "object_focus",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 0,
+    "all_persons": [],
+    "frame_number": 734
+  },
+  {
+    "case": "no_person",
+    "sub_case": "object_focus",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 0,
+    "all_persons": [],
+    "frame_number": 735
+  },
+  {
+    "case": "no_person",
+    "sub_case": "object_focus",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 0,
+    "all_persons": [],
+    "frame_number": 736
+  },
+  {
+    "case": "no_person",
+    "sub_case": "object_focus",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 0,
+    "all_persons": [],
+    "frame_number": 737
+  },
+  {
+    "case": "no_person",
+    "sub_case": "object_focus",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 0,
+    "all_persons": [],
+    "frame_number": 738
+  },
+  {
+    "case": "no_person",
+    "sub_case": "object_focus",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 0,
+    "all_persons": [],
+    "frame_number": 739
+  },
+  {
+    "case": "no_person",
+    "sub_case": "object_focus",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 0,
+    "all_persons": [],
+    "frame_number": 740
+  },
+  {
+    "case": "no_person",
+    "sub_case": "object_focus",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 0,
+    "all_persons": [],
+    "frame_number": 741
+  },
+  {
+    "case": "no_person",
+    "sub_case": "object_focus",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 0,
+    "all_persons": [],
+    "frame_number": 742
+  },
+  {
+    "case": "no_person",
+    "sub_case": "object_focus",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 1,
+    "all_persons": [
+      {
+        "bbox": [
+          872,
+          56,
+          1713,
+          992
+        ],
+        "score": 0.9351443648338318
+      }
+    ],
+    "frame_number": 743
+  }
+]

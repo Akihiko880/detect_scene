@@ -1,0 +1,3526 @@
+[
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          908,
+          322,
+          1043,
+          735
+        ],
+        "score": 0.8810441493988037
+      },
+      {
+        "bbox": [
+          739,
+          339,
+          870,
+          763
+        ],
+        "score": 0.8560189008712769
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          908,
+          322,
+          1043,
+          735
+        ],
+        "score": 0.8810441493988037
+      },
+      {
+        "bbox": [
+          739,
+          339,
+          870,
+          763
+        ],
+        "score": 0.8560189008712769
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1358
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          910,
+          320,
+          1043,
+          739
+        ],
+        "score": 0.883414089679718
+      },
+      {
+        "bbox": [
+          742,
+          337,
+          872,
+          763
+        ],
+        "score": 0.8569949865341187
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          910,
+          320,
+          1043,
+          739
+        ],
+        "score": 0.883414089679718
+      },
+      {
+        "bbox": [
+          742,
+          337,
+          872,
+          763
+        ],
+        "score": 0.8569949865341187
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1359
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          910,
+          321,
+          1045,
+          751
+        ],
+        "score": 0.8857684135437012
+      },
+      {
+        "bbox": [
+          744,
+          335,
+          874,
+          760
+        ],
+        "score": 0.86040860414505
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          910,
+          321,
+          1045,
+          751
+        ],
+        "score": 0.8857684135437012
+      },
+      {
+        "bbox": [
+          744,
+          335,
+          874,
+          760
+        ],
+        "score": 0.86040860414505
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1360
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          913,
+          326,
+          1046,
+          756
+        ],
+        "score": 0.8911890983581543
+      },
+      {
+        "bbox": [
+          746,
+          331,
+          875,
+          753
+        ],
+        "score": 0.8680822849273682
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          913,
+          326,
+          1046,
+          756
+        ],
+        "score": 0.8911890983581543
+      },
+      {
+        "bbox": [
+          746,
+          331,
+          875,
+          753
+        ],
+        "score": 0.8680822849273682
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1361
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          912,
+          328,
+          1048,
+          754
+        ],
+        "score": 0.8970810174942017
+      },
+      {
+        "bbox": [
+          749,
+          326,
+          878,
+          750
+        ],
+        "score": 0.8473835587501526
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          912,
+          328,
+          1048,
+          754
+        ],
+        "score": 0.8970810174942017
+      },
+      {
+        "bbox": [
+          749,
+          326,
+          878,
+          750
+        ],
+        "score": 0.8473835587501526
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1362
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          914,
+          331,
+          1049,
+          752
+        ],
+        "score": 0.8858596682548523
+      },
+      {
+        "bbox": [
+          750,
+          322,
+          880,
+          750
+        ],
+        "score": 0.862464189529419
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          914,
+          331,
+          1049,
+          752
+        ],
+        "score": 0.8858596682548523
+      },
+      {
+        "bbox": [
+          750,
+          322,
+          880,
+          750
+        ],
+        "score": 0.862464189529419
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1363
+  },
+  {
+    "case": "no_person",
+    "sub_case": "persons_too_small_for_crop",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 1,
+    "all_persons": [
+      {
+        "bbox": [
+          917,
+          327,
+          1055,
+          749
+        ],
+        "score": 0.8755049705505371
+      }
+    ],
+    "debug_info": "Degraded to 1 person, but P1 area 0.0281 is still < MIN_SINGLE (0.04)",
+    "frame_number": 1364
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          761,
+          318,
+          896,
+          747
+        ],
+        "score": 0.8556851744651794
+      },
+      {
+        "bbox": [
+          926,
+          323,
+          1058,
+          748
+        ],
+        "score": 0.8650397658348083
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          926,
+          323,
+          1058,
+          748
+        ],
+        "score": 0.8650397658348083
+      },
+      {
+        "bbox": [
+          761,
+          318,
+          896,
+          747
+        ],
+        "score": 0.8556851744651794
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1365
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          769,
+          316,
+          910,
+          744
+        ],
+        "score": 0.8403762578964233
+      },
+      {
+        "bbox": [
+          931,
+          319,
+          1066,
+          745
+        ],
+        "score": 0.883124589920044
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          931,
+          319,
+          1066,
+          745
+        ],
+        "score": 0.883124589920044
+      },
+      {
+        "bbox": [
+          769,
+          316,
+          910,
+          744
+        ],
+        "score": 0.8403762578964233
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1366
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          940,
+          314,
+          1073,
+          743
+        ],
+        "score": 0.8772192001342773
+      },
+      {
+        "bbox": [
+          777,
+          318,
+          908,
+          743
+        ],
+        "score": 0.8401818871498108
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          940,
+          314,
+          1073,
+          743
+        ],
+        "score": 0.8772192001342773
+      },
+      {
+        "bbox": [
+          777,
+          318,
+          908,
+          743
+        ],
+        "score": 0.8401818871498108
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1367
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          948,
+          309,
+          1083,
+          740
+        ],
+        "score": 0.8588243722915649
+      },
+      {
+        "bbox": [
+          784,
+          319,
+          915,
+          748
+        ],
+        "score": 0.8606305122375488
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          784,
+          319,
+          915,
+          748
+        ],
+        "score": 0.8606305122375488
+      },
+      {
+        "bbox": [
+          948,
+          309,
+          1083,
+          740
+        ],
+        "score": 0.8588243722915649
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1368
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          961,
+          306,
+          1099,
+          739
+        ],
+        "score": 0.8645360469818115
+      },
+      {
+        "bbox": [
+          797,
+          321,
+          928,
+          756
+        ],
+        "score": 0.8577694892883301
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          961,
+          306,
+          1099,
+          739
+        ],
+        "score": 0.8645360469818115
+      },
+      {
+        "bbox": [
+          797,
+          321,
+          928,
+          756
+        ],
+        "score": 0.8577694892883301
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1369
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          804,
+          326,
+          939,
+          766
+        ],
+        "score": 0.8555114269256592
+      },
+      {
+        "bbox": [
+          972,
+          304,
+          1106,
+          739
+        ],
+        "score": 0.8738692998886108
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          972,
+          304,
+          1106,
+          739
+        ],
+        "score": 0.8738692998886108
+      },
+      {
+        "bbox": [
+          804,
+          326,
+          939,
+          766
+        ],
+        "score": 0.8555114269256592
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1370
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          979,
+          304,
+          1115,
+          739
+        ],
+        "score": 0.8710145354270935
+      },
+      {
+        "bbox": [
+          812,
+          330,
+          943,
+          768
+        ],
+        "score": 0.8427409529685974
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          979,
+          304,
+          1115,
+          739
+        ],
+        "score": 0.8710145354270935
+      },
+      {
+        "bbox": [
+          812,
+          330,
+          943,
+          768
+        ],
+        "score": 0.8427409529685974
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1371
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          986,
+          304,
+          1123,
+          741
+        ],
+        "score": 0.8775559067726135
+      },
+      {
+        "bbox": [
+          819,
+          334,
+          947,
+          767
+        ],
+        "score": 0.8662174940109253
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          986,
+          304,
+          1123,
+          741
+        ],
+        "score": 0.8775559067726135
+      },
+      {
+        "bbox": [
+          819,
+          334,
+          947,
+          767
+        ],
+        "score": 0.8662174940109253
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1372
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          989,
+          306,
+          1129,
+          744
+        ],
+        "score": 0.8434868454933167
+      },
+      {
+        "bbox": [
+          824,
+          335,
+          950,
+          766
+        ],
+        "score": 0.8588457107543945
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          824,
+          335,
+          950,
+          766
+        ],
+        "score": 0.8588457107543945
+      },
+      {
+        "bbox": [
+          989,
+          306,
+          1129,
+          744
+        ],
+        "score": 0.8434868454933167
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1373
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          996,
+          308,
+          1133,
+          749
+        ],
+        "score": 0.8650171756744385
+      },
+      {
+        "bbox": [
+          826,
+          331,
+          953,
+          763
+        ],
+        "score": 0.8649755120277405
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          996,
+          308,
+          1133,
+          749
+        ],
+        "score": 0.8650171756744385
+      },
+      {
+        "bbox": [
+          826,
+          331,
+          953,
+          763
+        ],
+        "score": 0.8649755120277405
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1374
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          1002,
+          311,
+          1138,
+          761
+        ],
+        "score": 0.8683041930198669
+      },
+      {
+        "bbox": [
+          829,
+          329,
+          955,
+          762
+        ],
+        "score": 0.8568314909934998
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          1002,
+          311,
+          1138,
+          761
+        ],
+        "score": 0.8683041930198669
+      },
+      {
+        "bbox": [
+          829,
+          329,
+          955,
+          762
+        ],
+        "score": 0.8568314909934998
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1375
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          1007,
+          315,
+          1141,
+          762
+        ],
+        "score": 0.877945601940155
+      },
+      {
+        "bbox": [
+          832,
+          324,
+          958,
+          762
+        ],
+        "score": 0.8246465921401978
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          1007,
+          315,
+          1141,
+          762
+        ],
+        "score": 0.877945601940155
+      },
+      {
+        "bbox": [
+          832,
+          324,
+          958,
+          762
+        ],
+        "score": 0.8246465921401978
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1376
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          1010,
+          320,
+          1147,
+          759
+        ],
+        "score": 0.8831775784492493
+      },
+      {
+        "bbox": [
+          836,
+          319,
+          965,
+          761
+        ],
+        "score": 0.8377271890640259
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          1010,
+          320,
+          1147,
+          759
+        ],
+        "score": 0.8831775784492493
+      },
+      {
+        "bbox": [
+          836,
+          319,
+          965,
+          761
+        ],
+        "score": 0.8377271890640259
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1377
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          1018,
+          323,
+          1156,
+          757
+        ],
+        "score": 0.8700263500213623
+      },
+      {
+        "bbox": [
+          839,
+          314,
+          970,
+          759
+        ],
+        "score": 0.837568998336792
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          1018,
+          323,
+          1156,
+          757
+        ],
+        "score": 0.8700263500213623
+      },
+      {
+        "bbox": [
+          839,
+          314,
+          970,
+          759
+        ],
+        "score": 0.837568998336792
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1378
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          1021,
+          326,
+          1156,
+          757
+        ],
+        "score": 0.8730635046958923
+      },
+      {
+        "bbox": [
+          841,
+          312,
+          970,
+          760
+        ],
+        "score": 0.8467749357223511
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          1021,
+          326,
+          1156,
+          757
+        ],
+        "score": 0.8730635046958923
+      },
+      {
+        "bbox": [
+          841,
+          312,
+          970,
+          760
+        ],
+        "score": 0.8467749357223511
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1379
+  },
+  {
+    "case": "no_person",
+    "sub_case": "persons_too_small_for_crop",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 1,
+    "all_persons": [
+      {
+        "bbox": [
+          1022,
+          325,
+          1164,
+          756
+        ],
+        "score": 0.8853909969329834
+      }
+    ],
+    "debug_info": "Degraded to 1 person, but P1 area 0.0295 is still < MIN_SINGLE (0.04)",
+    "frame_number": 1380
+  },
+  {
+    "case": "no_person",
+    "sub_case": "persons_too_small_for_crop",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 1,
+    "all_persons": [
+      {
+        "bbox": [
+          1021,
+          320,
+          1160,
+          755
+        ],
+        "score": 0.8928731083869934
+      }
+    ],
+    "debug_info": "Degraded to 1 person, but P1 area 0.0292 is still < MIN_SINGLE (0.04)",
+    "frame_number": 1381
+  },
+  {
+    "case": "no_person",
+    "sub_case": "person_too_small_for_crop",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 1,
+    "all_persons": [
+      {
+        "bbox": [
+          1016,
+          317,
+          1153,
+          755
+        ],
+        "score": 0.8932904005050659
+      }
+    ],
+    "debug_info": "Single person area 0.0289 < 0.04",
+    "frame_number": 1382
+  },
+  {
+    "case": "no_person",
+    "sub_case": "person_too_small_for_crop",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 1,
+    "all_persons": [
+      {
+        "bbox": [
+          1009,
+          314,
+          1146,
+          753
+        ],
+        "score": 0.8984013795852661
+      }
+    ],
+    "debug_info": "Single person area 0.0290 < 0.04",
+    "frame_number": 1383
+  },
+  {
+    "case": "no_person",
+    "sub_case": "person_too_small_for_crop",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 2,
+    "all_persons": [
+      {
+        "bbox": [
+          1005,
+          310,
+          1142,
+          753
+        ],
+        "score": 0.8966511487960815
+      },
+      {
+        "bbox": [
+          827,
+          320,
+          959,
+          776
+        ],
+        "score": 0.8218162655830383
+      }
+    ],
+    "debug_info": "Single person area 0.0293 < 0.04",
+    "frame_number": 1384
+  },
+  {
+    "case": "no_person",
+    "sub_case": "person_too_small_for_crop",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 2,
+    "all_persons": [
+      {
+        "bbox": [
+          1003,
+          310,
+          1141,
+          753
+        ],
+        "score": 0.8951372504234314
+      },
+      {
+        "bbox": [
+          827,
+          325,
+          957,
+          787
+        ],
+        "score": 0.8413978815078735
+      }
+    ],
+    "debug_info": "Single person area 0.0295 < 0.04",
+    "frame_number": 1385
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          1002,
+          312,
+          1139,
+          756
+        ],
+        "score": 0.8943823575973511
+      },
+      {
+        "bbox": [
+          828,
+          330,
+          961,
+          785
+        ],
+        "score": 0.8554893136024475
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          1002,
+          312,
+          1139,
+          756
+        ],
+        "score": 0.8943823575973511
+      },
+      {
+        "bbox": [
+          828,
+          330,
+          961,
+          785
+        ],
+        "score": 0.8554893136024475
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1386
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          1000,
+          315,
+          1138,
+          765
+        ],
+        "score": 0.8976312279701233
+      },
+      {
+        "bbox": [
+          829,
+          334,
+          963,
+          781
+        ],
+        "score": 0.8318238854408264
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          1000,
+          315,
+          1138,
+          765
+        ],
+        "score": 0.8976312279701233
+      },
+      {
+        "bbox": [
+          829,
+          334,
+          963,
+          781
+        ],
+        "score": 0.8318238854408264
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1387
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          996,
+          320,
+          1136,
+          779
+        ],
+        "score": 0.8897660970687866
+      },
+      {
+        "bbox": [
+          829,
+          335,
+          962,
+          785
+        ],
+        "score": 0.8433009386062622
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          996,
+          320,
+          1136,
+          779
+        ],
+        "score": 0.8897660970687866
+      },
+      {
+        "bbox": [
+          829,
+          335,
+          962,
+          785
+        ],
+        "score": 0.8433009386062622
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1388
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          994,
+          328,
+          1136,
+          783
+        ],
+        "score": 0.8873060941696167
+      },
+      {
+        "bbox": [
+          829,
+          334,
+          964,
+          785
+        ],
+        "score": 0.8360618352890015
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          994,
+          328,
+          1136,
+          783
+        ],
+        "score": 0.8873060941696167
+      },
+      {
+        "bbox": [
+          829,
+          334,
+          964,
+          785
+        ],
+        "score": 0.8360618352890015
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1389
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          829,
+          331,
+          974,
+          784
+        ],
+        "score": 0.830174446105957
+      },
+      {
+        "bbox": [
+          992,
+          335,
+          1135,
+          782
+        ],
+        "score": 0.8865077495574951
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          992,
+          335,
+          1135,
+          782
+        ],
+        "score": 0.8865077495574951
+      },
+      {
+        "bbox": [
+          829,
+          331,
+          974,
+          784
+        ],
+        "score": 0.830174446105957
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1390
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          829,
+          327,
+          976,
+          781
+        ],
+        "score": 0.8578786849975586
+      },
+      {
+        "bbox": [
+          991,
+          338,
+          1136,
+          780
+        ],
+        "score": 0.886021614074707
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          991,
+          338,
+          1136,
+          780
+        ],
+        "score": 0.886021614074707
+      },
+      {
+        "bbox": [
+          829,
+          327,
+          976,
+          781
+        ],
+        "score": 0.8578786849975586
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1391
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          829,
+          321,
+          982,
+          780
+        ],
+        "score": 0.8246917128562927
+      },
+      {
+        "bbox": [
+          991,
+          336,
+          1143,
+          779
+        ],
+        "score": 0.8891457915306091
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          991,
+          336,
+          1143,
+          779
+        ],
+        "score": 0.8891457915306091
+      },
+      {
+        "bbox": [
+          829,
+          321,
+          982,
+          780
+        ],
+        "score": 0.8246917128562927
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1392
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          829,
+          320,
+          994,
+          780
+        ],
+        "score": 0.8822425007820129
+      },
+      {
+        "bbox": [
+          991,
+          332,
+          1146,
+          777
+        ],
+        "score": 0.8885887861251831
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          991,
+          332,
+          1146,
+          777
+        ],
+        "score": 0.8885887861251831
+      },
+      {
+        "bbox": [
+          829,
+          320,
+          994,
+          780
+        ],
+        "score": 0.8822425007820129
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1393
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          828,
+          317,
+          993,
+          777
+        ],
+        "score": 0.9017011523246765
+      },
+      {
+        "bbox": [
+          991,
+          327,
+          1150,
+          776
+        ],
+        "score": 0.8947967886924744
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          828,
+          317,
+          993,
+          777
+        ],
+        "score": 0.9017011523246765
+      },
+      {
+        "bbox": [
+          991,
+          327,
+          1150,
+          776
+        ],
+        "score": 0.8947967886924744
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1394
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          828,
+          315,
+          990,
+          776
+        ],
+        "score": 0.9016579389572144
+      },
+      {
+        "bbox": [
+          992,
+          321,
+          1152,
+          774
+        ],
+        "score": 0.8955167531967163
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          828,
+          315,
+          990,
+          776
+        ],
+        "score": 0.9016579389572144
+      },
+      {
+        "bbox": [
+          992,
+          321,
+          1152,
+          774
+        ],
+        "score": 0.8955167531967163
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1395
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          992,
+          316,
+          1158,
+          769
+        ],
+        "score": 0.8849982619285583
+      },
+      {
+        "bbox": [
+          828,
+          315,
+          986,
+          780
+        ],
+        "score": 0.8980053067207336
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          828,
+          315,
+          986,
+          780
+        ],
+        "score": 0.8980053067207336
+      },
+      {
+        "bbox": [
+          992,
+          316,
+          1158,
+          769
+        ],
+        "score": 0.8849982619285583
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1396
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          992,
+          310,
+          1161,
+          765
+        ],
+        "score": 0.9053305387496948
+      },
+      {
+        "bbox": [
+          828,
+          315,
+          983,
+          783
+        ],
+        "score": 0.8936910629272461
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          992,
+          310,
+          1161,
+          765
+        ],
+        "score": 0.9053305387496948
+      },
+      {
+        "bbox": [
+          828,
+          315,
+          983,
+          783
+        ],
+        "score": 0.8936910629272461
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1397
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          994,
+          304,
+          1164,
+          761
+        ],
+        "score": 0.9060611128807068
+      },
+      {
+        "bbox": [
+          828,
+          317,
+          979,
+          794
+        ],
+        "score": 0.8775089979171753
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          994,
+          304,
+          1164,
+          761
+        ],
+        "score": 0.9060611128807068
+      },
+      {
+        "bbox": [
+          828,
+          317,
+          979,
+          794
+        ],
+        "score": 0.8775089979171753
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1398
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          995,
+          298,
+          1166,
+          756
+        ],
+        "score": 0.9098902940750122
+      },
+      {
+        "bbox": [
+          828,
+          317,
+          977,
+          791
+        ],
+        "score": 0.8662542104721069
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          995,
+          298,
+          1166,
+          756
+        ],
+        "score": 0.9098902940750122
+      },
+      {
+        "bbox": [
+          828,
+          317,
+          977,
+          791
+        ],
+        "score": 0.8662542104721069
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1399
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          998,
+          290,
+          1169,
+          752
+        ],
+        "score": 0.9052764177322388
+      },
+      {
+        "bbox": [
+          828,
+          321,
+          978,
+          781
+        ],
+        "score": 0.862197995185852
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          998,
+          290,
+          1169,
+          752
+        ],
+        "score": 0.9052764177322388
+      },
+      {
+        "bbox": [
+          828,
+          321,
+          978,
+          781
+        ],
+        "score": 0.862197995185852
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1400
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          1002,
+          283,
+          1165,
+          749
+        ],
+        "score": 0.8965516686439514
+      },
+      {
+        "bbox": [
+          829,
+          306,
+          978,
+          770
+        ],
+        "score": 0.8613458275794983
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          1002,
+          283,
+          1165,
+          749
+        ],
+        "score": 0.8965516686439514
+      },
+      {
+        "bbox": [
+          829,
+          306,
+          978,
+          770
+        ],
+        "score": 0.8613458275794983
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1401
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          829,
+          248,
+          976,
+          760
+        ],
+        "score": 0.8329586982727051
+      },
+      {
+        "bbox": [
+          1006,
+          278,
+          1164,
+          751
+        ],
+        "score": 0.9074316024780273
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          1006,
+          278,
+          1164,
+          751
+        ],
+        "score": 0.9074316024780273
+      },
+      {
+        "bbox": [
+          829,
+          248,
+          976,
+          760
+        ],
+        "score": 0.8329586982727051
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1402
+  },
+  {
+    "case": "no_person",
+    "sub_case": "persons_too_small_for_crop",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 1,
+    "all_persons": [
+      {
+        "bbox": [
+          1011,
+          264,
+          1166,
+          746
+        ],
+        "score": 0.8972846269607544
+      }
+    ],
+    "debug_info": "Degraded to 1 person, but P1 area 0.0360 is still < MIN_SINGLE (0.04)",
+    "frame_number": 1403
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          1015,
+          277,
+          1169,
+          738
+        ],
+        "score": 0.8768553137779236
+      },
+      {
+        "bbox": [
+          833,
+          245,
+          973,
+          745
+        ],
+        "score": 0.8371512293815613
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          1015,
+          277,
+          1169,
+          738
+        ],
+        "score": 0.8768553137779236
+      },
+      {
+        "bbox": [
+          833,
+          245,
+          973,
+          745
+        ],
+        "score": 0.8371512293815613
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1404
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          836,
+          231,
+          975,
+          739
+        ],
+        "score": 0.8445520401000977
+      },
+      {
+        "bbox": [
+          1019,
+          276,
+          1171,
+          733
+        ],
+        "score": 0.8755322694778442
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          1019,
+          276,
+          1171,
+          733
+        ],
+        "score": 0.8755322694778442
+      },
+      {
+        "bbox": [
+          836,
+          231,
+          975,
+          739
+        ],
+        "score": 0.8445520401000977
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1405
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          1024,
+          272,
+          1171,
+          727
+        ],
+        "score": 0.8707925081253052
+      },
+      {
+        "bbox": [
+          839,
+          260,
+          977,
+          735
+        ],
+        "score": 0.8584460616111755
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          1024,
+          272,
+          1171,
+          727
+        ],
+        "score": 0.8707925081253052
+      },
+      {
+        "bbox": [
+          839,
+          260,
+          977,
+          735
+        ],
+        "score": 0.8584460616111755
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1406
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          841,
+          218,
+          979,
+          731
+        ],
+        "score": 0.8452361822128296
+      },
+      {
+        "bbox": [
+          1026,
+          266,
+          1174,
+          721
+        ],
+        "score": 0.8687268495559692
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          1026,
+          266,
+          1174,
+          721
+        ],
+        "score": 0.8687268495559692
+      },
+      {
+        "bbox": [
+          841,
+          218,
+          979,
+          731
+        ],
+        "score": 0.8452361822128296
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1407
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          843,
+          226,
+          981,
+          726
+        ],
+        "score": 0.8397089838981628
+      },
+      {
+        "bbox": [
+          1027,
+          258,
+          1176,
+          716
+        ],
+        "score": 0.8275657892227173
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          843,
+          226,
+          981,
+          726
+        ],
+        "score": 0.8397089838981628
+      },
+      {
+        "bbox": [
+          1027,
+          258,
+          1176,
+          716
+        ],
+        "score": 0.8275657892227173
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1408
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          844,
+          239,
+          984,
+          721
+        ],
+        "score": 0.859015166759491
+      },
+      {
+        "bbox": [
+          1030,
+          249,
+          1166,
+          710
+        ],
+        "score": 0.8600286841392517
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          1030,
+          249,
+          1166,
+          710
+        ],
+        "score": 0.8600286841392517
+      },
+      {
+        "bbox": [
+          844,
+          239,
+          984,
+          721
+        ],
+        "score": 0.859015166759491
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1409
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          847,
+          236,
+          986,
+          720
+        ],
+        "score": 0.8647863864898682
+      },
+      {
+        "bbox": [
+          1031,
+          242,
+          1169,
+          706
+        ],
+        "score": 0.8374046087265015
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          847,
+          236,
+          986,
+          720
+        ],
+        "score": 0.8647863864898682
+      },
+      {
+        "bbox": [
+          1031,
+          242,
+          1169,
+          706
+        ],
+        "score": 0.8374046087265015
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1410
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          849,
+          226,
+          988,
+          726
+        ],
+        "score": 0.8537948727607727
+      },
+      {
+        "bbox": [
+          1029,
+          238,
+          1176,
+          701
+        ],
+        "score": 0.8659626841545105
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          1029,
+          238,
+          1176,
+          701
+        ],
+        "score": 0.8659626841545105
+      },
+      {
+        "bbox": [
+          849,
+          226,
+          988,
+          726
+        ],
+        "score": 0.8537948727607727
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1411
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          851,
+          196,
+          991,
+          734
+        ],
+        "score": 0.8447728753089905
+      },
+      {
+        "bbox": [
+          1026,
+          230,
+          1182,
+          696
+        ],
+        "score": 0.8708531856536865
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          1026,
+          230,
+          1182,
+          696
+        ],
+        "score": 0.8708531856536865
+      },
+      {
+        "bbox": [
+          851,
+          196,
+          991,
+          734
+        ],
+        "score": 0.8447728753089905
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1412
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          854,
+          192,
+          994,
+          735
+        ],
+        "score": 0.8241105675697327
+      },
+      {
+        "bbox": [
+          1025,
+          225,
+          1181,
+          696
+        ],
+        "score": 0.8622270822525024
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          1025,
+          225,
+          1181,
+          696
+        ],
+        "score": 0.8622270822525024
+      },
+      {
+        "bbox": [
+          854,
+          192,
+          994,
+          735
+        ],
+        "score": 0.8241105675697327
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1413
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          1019,
+          223,
+          1186,
+          698
+        ],
+        "score": 0.8694956302642822
+      },
+      {
+        "bbox": [
+          857,
+          185,
+          998,
+          730
+        ],
+        "score": 0.8576852083206177
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          1019,
+          223,
+          1186,
+          698
+        ],
+        "score": 0.8694956302642822
+      },
+      {
+        "bbox": [
+          857,
+          185,
+          998,
+          730
+        ],
+        "score": 0.8576852083206177
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1414
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          1016,
+          224,
+          1184,
+          708
+        ],
+        "score": 0.8484484553337097
+      },
+      {
+        "bbox": [
+          858,
+          191,
+          1000,
+          726
+        ],
+        "score": 0.8654030561447144
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          858,
+          191,
+          1000,
+          726
+        ],
+        "score": 0.8654030561447144
+      },
+      {
+        "bbox": [
+          1016,
+          224,
+          1184,
+          708
+        ],
+        "score": 0.8484484553337097
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1415
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          1010,
+          227,
+          1184,
+          716
+        ],
+        "score": 0.8575820922851562
+      },
+      {
+        "bbox": [
+          860,
+          195,
+          1002,
+          721
+        ],
+        "score": 0.8599620461463928
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          860,
+          195,
+          1002,
+          721
+        ],
+        "score": 0.8599620461463928
+      },
+      {
+        "bbox": [
+          1010,
+          227,
+          1184,
+          716
+        ],
+        "score": 0.8575820922851562
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1416
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          1009,
+          228,
+          1185,
+          712
+        ],
+        "score": 0.8370651006698608
+      },
+      {
+        "bbox": [
+          861,
+          233,
+          1002,
+          715
+        ],
+        "score": 0.8449194431304932
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          861,
+          233,
+          1002,
+          715
+        ],
+        "score": 0.8449194431304932
+      },
+      {
+        "bbox": [
+          1009,
+          228,
+          1185,
+          712
+        ],
+        "score": 0.8370651006698608
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1417
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          1008,
+          235,
+          1179,
+          711
+        ],
+        "score": 0.8384222984313965
+      },
+      {
+        "bbox": [
+          853,
+          239,
+          997,
+          714
+        ],
+        "score": 0.8670248985290527
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          853,
+          239,
+          997,
+          714
+        ],
+        "score": 0.8670248985290527
+      },
+      {
+        "bbox": [
+          1008,
+          235,
+          1179,
+          711
+        ],
+        "score": 0.8384222984313965
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1418
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          990,
+          237,
+          1172,
+          711
+        ],
+        "score": 0.8527353405952454
+      },
+      {
+        "bbox": [
+          848,
+          221,
+          994,
+          716
+        ],
+        "score": 0.8628572821617126
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          848,
+          221,
+          994,
+          716
+        ],
+        "score": 0.8628572821617126
+      },
+      {
+        "bbox": [
+          990,
+          237,
+          1172,
+          711
+        ],
+        "score": 0.8527353405952454
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1419
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          987,
+          235,
+          1171,
+          714
+        ],
+        "score": 0.8832056522369385
+      },
+      {
+        "bbox": [
+          845,
+          231,
+          994,
+          719
+        ],
+        "score": 0.8813652396202087
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          987,
+          235,
+          1171,
+          714
+        ],
+        "score": 0.8832056522369385
+      },
+      {
+        "bbox": [
+          845,
+          231,
+          994,
+          719
+        ],
+        "score": 0.8813652396202087
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1420
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          987,
+          246,
+          1168,
+          729
+        ],
+        "score": 0.8708041310310364
+      },
+      {
+        "bbox": [
+          843,
+          244,
+          992,
+          734
+        ],
+        "score": 0.8740940690040588
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          843,
+          244,
+          992,
+          734
+        ],
+        "score": 0.8740940690040588
+      },
+      {
+        "bbox": [
+          987,
+          246,
+          1168,
+          729
+        ],
+        "score": 0.8708041310310364
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1421
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          984,
+          255,
+          1170,
+          739
+        ],
+        "score": 0.8628662824630737
+      },
+      {
+        "bbox": [
+          841,
+          257,
+          991,
+          746
+        ],
+        "score": 0.8679289817810059
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          841,
+          257,
+          991,
+          746
+        ],
+        "score": 0.8679289817810059
+      },
+      {
+        "bbox": [
+          984,
+          255,
+          1170,
+          739
+        ],
+        "score": 0.8628662824630737
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1422
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          1013,
+          262,
+          1169,
+          746
+        ],
+        "score": 0.8186927437782288
+      },
+      {
+        "bbox": [
+          836,
+          270,
+          983,
+          761
+        ],
+        "score": 0.875632643699646
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          836,
+          270,
+          983,
+          761
+        ],
+        "score": 0.875632643699646
+      },
+      {
+        "bbox": [
+          1013,
+          262,
+          1169,
+          746
+        ],
+        "score": 0.8186927437782288
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1423
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          1013,
+          267,
+          1166,
+          758
+        ],
+        "score": 0.8489745259284973
+      },
+      {
+        "bbox": [
+          834,
+          278,
+          985,
+          775
+        ],
+        "score": 0.820751965045929
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          1013,
+          267,
+          1166,
+          758
+        ],
+        "score": 0.8489745259284973
+      },
+      {
+        "bbox": [
+          834,
+          278,
+          985,
+          775
+        ],
+        "score": 0.820751965045929
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1424
+  },
+  {
+    "case": "no_person",
+    "sub_case": "persons_too_small_for_crop",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 1,
+    "all_persons": [
+      {
+        "bbox": [
+          1011,
+          273,
+          1165,
+          767
+        ],
+        "score": 0.8718050718307495
+      }
+    ],
+    "debug_info": "Degraded to 1 person, but P1 area 0.0367 is still < MIN_SINGLE (0.04)",
+    "frame_number": 1425
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          830,
+          275,
+          981,
+          808
+        ],
+        "score": 0.8529934287071228
+      },
+      {
+        "bbox": [
+          1011,
+          280,
+          1169,
+          777
+        ],
+        "score": 0.8209497928619385
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          830,
+          275,
+          981,
+          808
+        ],
+        "score": 0.8529934287071228
+      },
+      {
+        "bbox": [
+          1011,
+          280,
+          1169,
+          777
+        ],
+        "score": 0.8209497928619385
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1426
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          827,
+          276,
+          983,
+          809
+        ],
+        "score": 0.8233776092529297
+      },
+      {
+        "bbox": [
+          1013,
+          288,
+          1166,
+          788
+        ],
+        "score": 0.8756857514381409
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          1013,
+          288,
+          1166,
+          788
+        ],
+        "score": 0.8756857514381409
+      },
+      {
+        "bbox": [
+          827,
+          276,
+          983,
+          809
+        ],
+        "score": 0.8233776092529297
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1427
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          825,
+          318,
+          981,
+          813
+        ],
+        "score": 0.8140614032745361
+      },
+      {
+        "bbox": [
+          1014,
+          297,
+          1162,
+          801
+        ],
+        "score": 0.8773208856582642
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          1014,
+          297,
+          1162,
+          801
+        ],
+        "score": 0.8773208856582642
+      },
+      {
+        "bbox": [
+          825,
+          318,
+          981,
+          813
+        ],
+        "score": 0.8140614032745361
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1428
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          823,
+          291,
+          975,
+          816
+        ],
+        "score": 0.846442699432373
+      },
+      {
+        "bbox": [
+          1013,
+          308,
+          1163,
+          807
+        ],
+        "score": 0.8816052675247192
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          1013,
+          308,
+          1163,
+          807
+        ],
+        "score": 0.8816052675247192
+      },
+      {
+        "bbox": [
+          823,
+          291,
+          975,
+          816
+        ],
+        "score": 0.846442699432373
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1429
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          820,
+          353,
+          974,
+          835
+        ],
+        "score": 0.8651179671287537
+      },
+      {
+        "bbox": [
+          1019,
+          328,
+          1166,
+          826
+        ],
+        "score": 0.8839855194091797
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          1019,
+          328,
+          1166,
+          826
+        ],
+        "score": 0.8839855194091797
+      },
+      {
+        "bbox": [
+          820,
+          353,
+          974,
+          835
+        ],
+        "score": 0.8651179671287537
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1430
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          1014,
+          353,
+          1166,
+          844
+        ],
+        "score": 0.8702192306518555
+      },
+      {
+        "bbox": [
+          819,
+          371,
+          971,
+          855
+        ],
+        "score": 0.8660022616386414
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          1014,
+          353,
+          1166,
+          844
+        ],
+        "score": 0.8702192306518555
+      },
+      {
+        "bbox": [
+          819,
+          371,
+          971,
+          855
+        ],
+        "score": 0.8660022616386414
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1431
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          820,
+          362,
+          978,
+          865
+        ],
+        "score": 0.860292375087738
+      },
+      {
+        "bbox": [
+          1017,
+          370,
+          1173,
+          862
+        ],
+        "score": 0.8621207475662231
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          1017,
+          370,
+          1173,
+          862
+        ],
+        "score": 0.8621207475662231
+      },
+      {
+        "bbox": [
+          820,
+          362,
+          978,
+          865
+        ],
+        "score": 0.860292375087738
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1432
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          818,
+          397,
+          978,
+          865
+        ],
+        "score": 0.8781847953796387
+      },
+      {
+        "bbox": [
+          1017,
+          394,
+          1169,
+          865
+        ],
+        "score": 0.8238940834999084
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          818,
+          397,
+          978,
+          865
+        ],
+        "score": 0.8781847953796387
+      },
+      {
+        "bbox": [
+          1017,
+          394,
+          1169,
+          865
+        ],
+        "score": 0.8238940834999084
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1433
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          816,
+          424,
+          971,
+          866
+        ],
+        "score": 0.8881399631500244
+      },
+      {
+        "bbox": [
+          1018,
+          419,
+          1168,
+          866
+        ],
+        "score": 0.8368457555770874
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          816,
+          424,
+          971,
+          866
+        ],
+        "score": 0.8881399631500244
+      },
+      {
+        "bbox": [
+          1018,
+          419,
+          1168,
+          866
+        ],
+        "score": 0.8368457555770874
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1434
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          1014,
+          435,
+          1169,
+          867
+        ],
+        "score": 0.8319115042686462
+      },
+      {
+        "bbox": [
+          814,
+          440,
+          967,
+          867
+        ],
+        "score": 0.8919621706008911
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          814,
+          440,
+          967,
+          867
+        ],
+        "score": 0.8919621706008911
+      },
+      {
+        "bbox": [
+          1014,
+          435,
+          1169,
+          867
+        ],
+        "score": 0.8319115042686462
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 2,
+    "frame_number": 1435
+  },
+  {
+    "case": "two_persons_general",
+    "person": [
+      {
+        "bbox": [
+          12,
+          60,
+          501,
+          868
+        ],
+        "score": 0.9477391839027405
+      },
+      {
+        "bbox": [
+          412,
+          258,
+          938,
+          866
+        ],
+        "score": 0.9245140552520752
+      }
+    ],
+    "all_persons": [
+      {
+        "bbox": [
+          12,
+          60,
+          501,
+          868
+        ],
+        "score": 0.9477391839027405
+      },
+      {
+        "bbox": [
+          412,
+          258,
+          938,
+          866
+        ],
+        "score": 0.9245140552520752
+      },
+      {
+        "bbox": [
+          876,
+          245,
+          1227,
+          866
+        ],
+        "score": 0.9186628460884094
+      },
+      {
+        "bbox": [
+          1590,
+          226,
+          1898,
+          999
+        ],
+        "score": 0.874908447265625
+      },
+      {
+        "bbox": [
+          1247,
+          250,
+          1449,
+          717
+        ],
+        "score": 0.8459592461585999
+      },
+      {
+        "bbox": [
+          493,
+          226,
+          653,
+          544
+        ],
+        "score": 0.8190961480140686
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "detected_person_count": 6,
+    "frame_number": 1436
+  }
+]

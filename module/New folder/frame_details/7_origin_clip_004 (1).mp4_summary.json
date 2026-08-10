@@ -1,0 +1,315 @@
+{
+  "video_id": "7_origin_clip_004 (1).mp4",
+  "fps": 25.0,
+  "resolution": {
+    "width": 1920,
+    "height": 1080
+  },
+  "total_scenes": 33,
+  "total_clips": 1,
+  "scene_classes_distribution": {
+    "Class 1: 1 người - Outdoor": 11,
+    "Class 4: Vật thể / Cảnh quan": 13,
+    "Class 2: 2 người - Outdoor": 3,
+    "Class 3: Nhóm người - Outdoor": 6
+  },
+  "scenes": [
+    {
+      "shot_id": 1,
+      "clip_id": "7_origin_clip_004 (1).mp4",
+      "start_frame": 0,
+      "end_frame": 350,
+      "start_time": "00:00.00",
+      "end_time": "00:14.00",
+      "scene_class": "Class 1: 1 người - Outdoor"
+    },
+    {
+      "shot_id": 2,
+      "clip_id": "7_origin_clip_004 (1).mp4",
+      "start_frame": 350,
+      "end_frame": 437,
+      "start_time": "00:14.00",
+      "end_time": "00:17.48",
+      "scene_class": "Class 4: Vật thể / Cảnh quan"
+    },
+    {
+      "shot_id": 3,
+      "clip_id": "7_origin_clip_004 (1).mp4",
+      "start_frame": 437,
+      "end_frame": 488,
+      "start_time": "00:17.48",
+      "end_time": "00:19.52",
+      "scene_class": "Class 4: Vật thể / Cảnh quan"
+    },
+    {
+      "shot_id": 4,
+      "clip_id": "7_origin_clip_004 (1).mp4",
+      "start_frame": 488,
+      "end_frame": 539,
+      "start_time": "00:19.52",
+      "end_time": "00:21.56",
+      "scene_class": "Class 4: Vật thể / Cảnh quan"
+    },
+    {
+      "shot_id": 5,
+      "clip_id": "7_origin_clip_004 (1).mp4",
+      "start_frame": 539,
+      "end_frame": 590,
+      "start_time": "00:21.56",
+      "end_time": "00:23.60",
+      "scene_class": "Class 4: Vật thể / Cảnh quan"
+    },
+    {
+      "shot_id": 6,
+      "clip_id": "7_origin_clip_004 (1).mp4",
+      "start_frame": 590,
+      "end_frame": 634,
+      "start_time": "00:23.60",
+      "end_time": "00:25.36",
+      "scene_class": "Class 1: 1 người - Outdoor"
+    },
+    {
+      "shot_id": 7,
+      "clip_id": "7_origin_clip_004 (1).mp4",
+      "start_frame": 634,
+      "end_frame": 665,
+      "start_time": "00:25.36",
+      "end_time": "00:26.60",
+      "scene_class": "Class 4: Vật thể / Cảnh quan"
+    },
+    {
+      "shot_id": 8,
+      "clip_id": "7_origin_clip_004 (1).mp4",
+      "start_frame": 665,
+      "end_frame": 696,
+      "start_time": "00:26.60",
+      "end_time": "00:27.84",
+      "scene_class": "Class 2: 2 người - Outdoor"
+    },
+    {
+      "shot_id": 9,
+      "clip_id": "7_origin_clip_004 (1).mp4",
+      "start_frame": 696,
+      "end_frame": 743,
+      "start_time": "00:27.84",
+      "end_time": "00:29.72",
+      "scene_class": "Class 4: Vật thể / Cảnh quan"
+    },
+    {
+      "shot_id": 10,
+      "clip_id": "7_origin_clip_004 (1).mp4",
+      "start_frame": 743,
+      "end_frame": 827,
+      "start_time": "00:29.72",
+      "end_time": "00:33.08",
+      "scene_class": "Class 1: 1 người - Outdoor"
+    },
+    {
+      "shot_id": 11,
+      "clip_id": "7_origin_clip_004 (1).mp4",
+      "start_frame": 827,
+      "end_frame": 868,
+      "start_time": "00:33.08",
+      "end_time": "00:34.72",
+      "scene_class": "Class 2: 2 người - Outdoor"
+    },
+    {
+      "shot_id": 12,
+      "clip_id": "7_origin_clip_004 (1).mp4",
+      "start_frame": 868,
+      "end_frame": 906,
+      "start_time": "00:34.72",
+      "end_time": "00:36.24",
+      "scene_class": "Class 4: Vật thể / Cảnh quan"
+    },
+    {
+      "shot_id": 13,
+      "clip_id": "7_origin_clip_004 (1).mp4",
+      "start_frame": 906,
+      "end_frame": 972,
+      "start_time": "00:36.24",
+      "end_time": "00:38.88",
+      "scene_class": "Class 3: Nhóm người - Outdoor"
+    },
+    {
+      "shot_id": 14,
+      "clip_id": "7_origin_clip_004 (1).mp4",
+      "start_frame": 972,
+      "end_frame": 1044,
+      "start_time": "00:38.88",
+      "end_time": "00:41.76",
+      "scene_class": "Class 4: Vật thể / Cảnh quan"
+    },
+    {
+      "shot_id": 15,
+      "clip_id": "7_origin_clip_004 (1).mp4",
+      "start_frame": 1044,
+      "end_frame": 1126,
+      "start_time": "00:41.76",
+      "end_time": "00:45.04",
+      "scene_class": "Class 3: Nhóm người - Outdoor"
+    },
+    {
+      "shot_id": 16,
+      "clip_id": "7_origin_clip_004 (1).mp4",
+      "start_frame": 1126,
+      "end_frame": 1174,
+      "start_time": "00:45.04",
+      "end_time": "00:46.96",
+      "scene_class": "Class 4: Vật thể / Cảnh quan"
+    },
+    {
+      "shot_id": 17,
+      "clip_id": "7_origin_clip_004 (1).mp4",
+      "start_frame": 1174,
+      "end_frame": 1220,
+      "start_time": "00:46.96",
+      "end_time": "00:48.80",
+      "scene_class": "Class 3: Nhóm người - Outdoor"
+    },
+    {
+      "shot_id": 18,
+      "clip_id": "7_origin_clip_004 (1).mp4",
+      "start_frame": 1220,
+      "end_frame": 1235,
+      "start_time": "00:48.80",
+      "end_time": "00:49.40",
+      "scene_class": "Class 1: 1 người - Outdoor"
+    },
+    {
+      "shot_id": 19,
+      "clip_id": "7_origin_clip_004 (1).mp4",
+      "start_frame": 1235,
+      "end_frame": 1341,
+      "start_time": "00:49.40",
+      "end_time": "00:53.64",
+      "scene_class": "Class 1: 1 người - Outdoor"
+    },
+    {
+      "shot_id": 20,
+      "clip_id": "7_origin_clip_004 (1).mp4",
+      "start_frame": 1341,
+      "end_frame": 1377,
+      "start_time": "00:53.64",
+      "end_time": "00:55.08",
+      "scene_class": "Class 4: Vật thể / Cảnh quan"
+    },
+    {
+      "shot_id": 21,
+      "clip_id": "7_origin_clip_004 (1).mp4",
+      "start_frame": 1377,
+      "end_frame": 1407,
+      "start_time": "00:55.08",
+      "end_time": "00:56.28",
+      "scene_class": "Class 4: Vật thể / Cảnh quan"
+    },
+    {
+      "shot_id": 22,
+      "clip_id": "7_origin_clip_004 (1).mp4",
+      "start_frame": 1407,
+      "end_frame": 1443,
+      "start_time": "00:56.28",
+      "end_time": "00:57.72",
+      "scene_class": "Class 1: 1 người - Outdoor"
+    },
+    {
+      "shot_id": 23,
+      "clip_id": "7_origin_clip_004 (1).mp4",
+      "start_frame": 1443,
+      "end_frame": 1458,
+      "start_time": "00:57.72",
+      "end_time": "00:58.32",
+      "scene_class": "Class 1: 1 người - Outdoor"
+    },
+    {
+      "shot_id": 24,
+      "clip_id": "7_origin_clip_004 (1).mp4",
+      "start_frame": 1458,
+      "end_frame": 1471,
+      "start_time": "00:58.32",
+      "end_time": "00:58.84",
+      "scene_class": "Class 1: 1 người - Outdoor"
+    },
+    {
+      "shot_id": 25,
+      "clip_id": "7_origin_clip_004 (1).mp4",
+      "start_frame": 1471,
+      "end_frame": 1482,
+      "start_time": "00:58.84",
+      "end_time": "00:59.28",
+      "scene_class": "Class 1: 1 người - Outdoor"
+    },
+    {
+      "shot_id": 26,
+      "clip_id": "7_origin_clip_004 (1).mp4",
+      "start_frame": 1482,
+      "end_frame": 1514,
+      "start_time": "00:59.28",
+      "end_time": "01:00.56",
+      "scene_class": "Class 1: 1 người - Outdoor"
+    },
+    {
+      "shot_id": 27,
+      "clip_id": "7_origin_clip_004 (1).mp4",
+      "start_frame": 1514,
+      "end_frame": 1607,
+      "start_time": "01:00.56",
+      "end_time": "01:04.28",
+      "scene_class": "Class 3: Nhóm người - Outdoor"
+    },
+    {
+      "shot_id": 28,
+      "clip_id": "7_origin_clip_004 (1).mp4",
+      "start_frame": 1607,
+      "end_frame": 1628,
+      "start_time": "01:04.28",
+      "end_time": "01:05.12",
+      "scene_class": "Class 4: Vật thể / Cảnh quan"
+    },
+    {
+      "shot_id": 29,
+      "clip_id": "7_origin_clip_004 (1).mp4",
+      "start_frame": 1628,
+      "end_frame": 1659,
+      "start_time": "01:05.12",
+      "end_time": "01:06.36",
+      "scene_class": "Class 3: Nhóm người - Outdoor"
+    },
+    {
+      "shot_id": 30,
+      "clip_id": "7_origin_clip_004 (1).mp4",
+      "start_frame": 1659,
+      "end_frame": 1690,
+      "start_time": "01:06.36",
+      "end_time": "01:07.60",
+      "scene_class": "Class 1: 1 người - Outdoor"
+    },
+    {
+      "shot_id": 31,
+      "clip_id": "7_origin_clip_004 (1).mp4",
+      "start_frame": 1690,
+      "end_frame": 1741,
+      "start_time": "01:07.60",
+      "end_time": "01:09.64",
+      "scene_class": "Class 2: 2 người - Outdoor"
+    },
+    {
+      "shot_id": 32,
+      "clip_id": "7_origin_clip_004 (1).mp4",
+      "start_frame": 1741,
+      "end_frame": 1772,
+      "start_time": "01:09.64",
+      "end_time": "01:10.88",
+      "scene_class": "Class 4: Vật thể / Cảnh quan"
+    },
+    {
+      "shot_id": 33,
+      "clip_id": "7_origin_clip_004 (1).mp4",
+      "start_frame": 1772,
+      "end_frame": 1800,
+      "start_time": "01:10.88",
+      "end_time": "01:12.00",
+      "scene_class": "Class 3: Nhóm người - Outdoor"
+    }
+  ]
+}

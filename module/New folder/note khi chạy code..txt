@@ -1,0 +1,15 @@
+note khi chạy code. 
+khi install requirements.txt đảm bảo version python <=3.12
+nếu có lỗ  File "C:\Users\caida\AppData\Local\Programs\Python\Python312\Lib\site-packages\mediapipe\python\solution_base.py", line 457, in modify_options_fields
+    field_name].label
+                ^^^^^
+AttributeError: 'google._upb._message.FieldDescriptor' object has no attribute 'label'
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+
+vào Programs\Python\Python312\Lib\site-packages\mediapipe\python\solution_base.py tại dòng 457 
+sửa như sau:
+từ 
+field_label = calculator_options.DESCRIPTOR.fields_by_name[
+              field_name].label sửa thành 
+field_label = calculator_options.DESCRIPTOR.fields_by_name[
+              field_name]._label

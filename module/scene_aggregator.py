@@ -52,8 +52,7 @@ class SceneAggregator:
         return {
             "scene_class": best_class, "confidence": round(confidence, 4),
             "probabilities": {k: round(v, 4) for k, v in probabilities.items()},
-            "dominant_person_count": dominant_person_count,
-            "total_frames_analyzed": total_frames
+            "dominant_person_count": dominant_person_count, "total_frames_analyzed": total_frames
         }
 
     def _compute_frame_likelihoods(self, frame_res: Dict) -> np.ndarray:
@@ -80,8 +79,6 @@ class SceneAggregator:
                 target_cls = "Class 5: Unknown"
                 conf_multiplier = 0.8
             else:
-                # Đây là trường hợp người quá nhỏ (person_too_small_for_crop) 
-                # hoặc thực sự không có người -> Ưu tiên Class 4
                 target_cls = "Class 4: Vật thể / Cảnh quan"
                 conf_multiplier = 0.9
                 

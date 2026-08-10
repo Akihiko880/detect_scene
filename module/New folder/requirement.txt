@@ -1,0 +1,10 @@
+opencv-python == 4.13.0.92
+numpy
+tqdm
+ultralytics == 8.4.91
+torch==2.11.0
+torchvision==0.26.0
+Pillow== 11.3.0
+transformers == 5.13.1
+tokenizers == 0.22.2
+safetensors == 0.8.0

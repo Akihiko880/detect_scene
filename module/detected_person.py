@@ -108,11 +108,11 @@ class HumanDetection:
                 }
             # 3. Cả 2 đều đủ lớn
             else:
-                case = "two_persons_general" if "two persons talking" in composition_tags else "two_speakers"
+                if ( "two persons talking" in composition_tags or "interview" in composition_tags ): case = "two_speakers"
+                else: case = "two_persons_general"
                 return { 
                     "case": case, "person": persons_sorted[:2], "all_persons": all_persons_info, 
-                    "editorial_tags": editorial_tags, "editorial_summary": editorial_summary, 
-                    "detected_person_count": current_raw_count 
+                    "editorial_tags": editorial_tags, "editorial_summary": editorial_summary, "detected_person_count": current_raw_count 
                 }
 
         else:
@@ -251,7 +251,7 @@ class HumanDetection:
                     
                     # In log gọn gàng bằng tqdm.write để không bị đè lên progress bar
                     final_label = scene_summary.get("scene_class", "Unknown")
-                    tqdm.write(f"  💾 [Scene {scene_id}] Đã lưu {len(scene_sample_results)} frames → {filename} | Label: {final_label}")
+                    tqdm.write(f"[Scene {scene_id}] Đã lưu {len(scene_sample_results)} frames → {filename} | Label: {final_label}")
 
         cap.release()
         return clips_focus

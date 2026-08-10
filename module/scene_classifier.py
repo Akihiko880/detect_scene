@@ -232,9 +232,7 @@ class SceneClassifier:
         return flat_tags
     
     def get_editorial_summary(self, frame: np.ndarray) -> str:
-
-        tags = self.get_dominant_tags(frame, top_k=1)
-        
+        tags = self.get_dominant_tags(frame, top_k=1)        
         summary_parts = []
         for group in ["environment","composition"]:
             if tags.get(group):
@@ -248,3 +246,5 @@ class SceneClassifier:
             summary_parts.append(" | ".join([a.title() for a in attrs]))
         
         return " | ".join(summary_parts)
+    
+    

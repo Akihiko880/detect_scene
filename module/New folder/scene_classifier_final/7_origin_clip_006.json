@@ -1,0 +1,315 @@
+{
+    "video_name": "7_origin_clip_006.mp4",
+    "scene": [
+        {
+            "shot_id": 1,
+            "start_frame": 0,
+            "end_frame": 43,
+            "start_time": "00:00:00.000",
+            "end_time": "00:00:01.720",
+            "shot_class": "others",
+            "recommended_crop": "blurred_padding",
+            "target_bbox": null
+        },
+        {
+            "shot_id": 2,
+            "start_frame": 43,
+            "end_frame": 141,
+            "start_time": "00:00:01.720",
+            "end_time": "00:00:05.640",
+            "shot_class": "others",
+            "recommended_crop": "group_crop",
+            "target_bbox": [
+                222,
+                338,
+                670,
+                517
+            ]
+        },
+        {
+            "shot_id": 3,
+            "start_frame": 141,
+            "end_frame": 258,
+            "start_time": "00:00:05.640",
+            "end_time": "00:00:10.320",
+            "shot_class": "others",
+            "recommended_crop": "hard_cut_face_tracking",
+            "target_bbox": [
+                1294,
+                316,
+                1438,
+                633
+            ]
+        },
+        {
+            "shot_id": 4,
+            "start_frame": 258,
+            "end_frame": 375,
+            "start_time": "00:00:10.320",
+            "end_time": "00:00:15.000",
+            "shot_class": "studio_1_person",
+            "recommended_crop": "hard_cut_face_tracking",
+            "target_bbox": [
+                1463,
+                390,
+                1637,
+                769
+            ]
+        },
+        {
+            "shot_id": 5,
+            "start_frame": 375,
+            "end_frame": 461,
+            "start_time": "00:00:15.000",
+            "end_time": "00:00:18.440",
+            "shot_class": "others",
+            "recommended_crop": "hard_cut_face_tracking",
+            "target_bbox": [
+                1014,
+                181,
+                1089,
+                369
+            ]
+        },
+        {
+            "shot_id": 6,
+            "start_frame": 461,
+            "end_frame": 538,
+            "start_time": "00:00:18.440",
+            "end_time": "00:00:21.520",
+            "shot_class": "others",
+            "recommended_crop": "blurred_padding",
+            "target_bbox": null
+        },
+        {
+            "shot_id": 7,
+            "start_frame": 538,
+            "end_frame": 728,
+            "start_time": "00:00:21.520",
+            "end_time": "00:00:29.120",
+            "shot_class": "others",
+            "recommended_crop": "blurred_padding",
+            "target_bbox": null
+        },
+        {
+            "shot_id": 8,
+            "start_frame": 728,
+            "end_frame": 824,
+            "start_time": "00:00:29.120",
+            "end_time": "00:00:32.960",
+            "shot_class": "others",
+            "recommended_crop": "hard_cut_face_tracking",
+            "target_bbox": [
+                1040,
+                141,
+                1361,
+                607
+            ]
+        },
+        {
+            "shot_id": 9,
+            "start_frame": 824,
+            "end_frame": 916,
+            "start_time": "00:00:32.960",
+            "end_time": "00:00:36.640",
+            "shot_class": "others",
+            "recommended_crop": "hard_cut_face_tracking",
+            "target_bbox": [
+                1168,
+                259,
+                1638,
+                974
+            ]
+        },
+        {
+            "shot_id": 10,
+            "start_frame": 916,
+            "end_frame": 1009,
+            "start_time": "00:00:36.640",
+            "end_time": "00:00:40.360",
+            "shot_class": "others",
+            "recommended_crop": "blurred_padding",
+            "target_bbox": null
+        },
+        {
+            "shot_id": 11,
+            "start_frame": 1009,
+            "end_frame": 1358,
+            "start_time": "00:00:40.360",
+            "end_time": "00:00:54.320",
+            "shot_class": "studio_1_person",
+            "recommended_crop": "hard_cut_face_tracking",
+            "target_bbox": [
+                435,
+                107,
+                1163,
+                1015
+            ]
+        },
+        {
+            "shot_id": 12,
+            "start_frame": 1358,
+            "end_frame": 1436,
+            "start_time": "00:00:54.320",
+            "end_time": "00:00:57.440",
+            "shot_class": "others",
+            "recommended_crop": "group_crop",
+            "target_bbox": [
+                828,
+                304,
+                1164,
+                794
+            ]
+        },
+        {
+            "shot_id": 13,
+            "start_frame": 1436,
+            "end_frame": 1571,
+            "start_time": "00:00:57.440",
+            "end_time": "00:01:02.840",
+            "shot_class": "group_people",
+            "recommended_crop": "blurred_padding",
+            "target_bbox": null
+        },
+        {
+            "shot_id": 14,
+            "start_frame": 1571,
+            "end_frame": 1686,
+            "start_time": "00:01:02.840",
+            "end_time": "00:01:07.440",
+            "shot_class": "studio_1_person",
+            "recommended_crop": "blurred_padding",
+            "target_bbox": null
+        },
+        {
+            "shot_id": 15,
+            "start_frame": 1686,
+            "end_frame": 1759,
+            "start_time": "00:01:07.440",
+            "end_time": "00:01:10.360",
+            "shot_class": "studio_2_persons",
+            "recommended_crop": "blurred_padding",
+            "target_bbox": null
+        },
+        {
+            "shot_id": 16,
+            "start_frame": 1759,
+            "end_frame": 1856,
+            "start_time": "00:01:10.360",
+            "end_time": "00:01:14.240",
+            "shot_class": "others",
+            "recommended_crop": "hard_cut_face_tracking",
+            "target_bbox": [
+                426,
+                525,
+                672,
+                1071
+            ]
+        },
+        {
+            "shot_id": 17,
+            "start_frame": 1856,
+            "end_frame": 1985,
+            "start_time": "00:01:14.240",
+            "end_time": "00:01:19.400",
+            "shot_class": "others",
+            "recommended_crop": "group_crop",
+            "target_bbox": [
+                951,
+                331,
+                1423,
+                873
+            ]
+        },
+        {
+            "shot_id": 18,
+            "start_frame": 1985,
+            "end_frame": 2091,
+            "start_time": "00:01:19.400",
+            "end_time": "00:01:23.640",
+            "shot_class": "others",
+            "recommended_crop": "blurred_padding",
+            "target_bbox": null
+        },
+        {
+            "shot_id": 19,
+            "start_frame": 2091,
+            "end_frame": 2200,
+            "start_time": "00:01:23.640",
+            "end_time": "00:01:28.000",
+            "shot_class": "others",
+            "recommended_crop": "blurred_padding",
+            "target_bbox": null
+        },
+        {
+            "shot_id": 20,
+            "start_frame": 2200,
+            "end_frame": 2277,
+            "start_time": "00:01:28.000",
+            "end_time": "00:01:31.080",
+            "shot_class": "others",
+            "recommended_crop": "hard_cut_face_tracking",
+            "target_bbox": [
+                1248,
+                439,
+                1572,
+                986
+            ]
+        },
+        {
+            "shot_id": 21,
+            "start_frame": 2277,
+            "end_frame": 2368,
+            "start_time": "00:01:31.080",
+            "end_time": "00:01:34.720",
+            "shot_class": "studio_1_person",
+            "recommended_crop": "hard_cut_face_tracking",
+            "target_bbox": [
+                1254,
+                338,
+                1917,
+                979
+            ]
+        },
+        {
+            "shot_id": 22,
+            "start_frame": 2368,
+            "end_frame": 2467,
+            "start_time": "00:01:34.720",
+            "end_time": "00:01:38.680",
+            "shot_class": "studio_1_person",
+            "recommended_crop": "blurred_padding",
+            "target_bbox": null
+        },
+        {
+            "shot_id": 23,
+            "start_frame": 2467,
+            "end_frame": 2618,
+            "start_time": "00:01:38.680",
+            "end_time": "00:01:44.720",
+            "shot_class": "others",
+            "recommended_crop": "hard_cut_face_tracking",
+            "target_bbox": [
+                604,
+                471,
+                684,
+                731
+            ]
+        },
+        {
+            "shot_id": 24,
+            "start_frame": 2618,
+            "end_frame": 2775,
+            "start_time": "00:01:44.720",
+            "end_time": "00:01:51.000",
+            "shot_class": "others",
+            "recommended_crop": "hard_cut_face_tracking",
+            "target_bbox": [
+                168,
+                31,
+                731,
+                974
+            ]
+        }
+    ]
+}

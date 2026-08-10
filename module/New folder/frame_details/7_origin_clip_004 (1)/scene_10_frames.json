@@ -1,0 +1,2857 @@
+[
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        872,
+        56,
+        1713,
+        992
+      ],
+      "score": 0.9351443648338318
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          872,
+          56,
+          1713,
+          992
+        ],
+        "score": 0.9351443648338318
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        872,
+        56,
+        1713,
+        992
+      ],
+      "score": 0.9351443648338318
+    },
+    "detected_person_count": 1,
+    "frame_number": 743
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        872,
+        55,
+        1713,
+        992
+      ],
+      "score": 0.9315934777259827
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          872,
+          55,
+          1713,
+          992
+        ],
+        "score": 0.9315934777259827
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        872,
+        55,
+        1713,
+        992
+      ],
+      "score": 0.9315934777259827
+    },
+    "detected_person_count": 1,
+    "frame_number": 744
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        874,
+        61,
+        1713,
+        979
+      ],
+      "score": 0.94159334897995
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          874,
+          61,
+          1713,
+          979
+        ],
+        "score": 0.94159334897995
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        874,
+        61,
+        1713,
+        979
+      ],
+      "score": 0.94159334897995
+    },
+    "detected_person_count": 1,
+    "frame_number": 745
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        873,
+        59,
+        1714,
+        979
+      ],
+      "score": 0.9407665133476257
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          873,
+          59,
+          1714,
+          979
+        ],
+        "score": 0.9407665133476257
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        873,
+        59,
+        1714,
+        979
+      ],
+      "score": 0.9407665133476257
+    },
+    "detected_person_count": 1,
+    "frame_number": 746
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        874,
+        61,
+        1714,
+        981
+      ],
+      "score": 0.9369271993637085
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          874,
+          61,
+          1714,
+          981
+        ],
+        "score": 0.9369271993637085
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        874,
+        61,
+        1714,
+        981
+      ],
+      "score": 0.9369271993637085
+    },
+    "detected_person_count": 1,
+    "frame_number": 747
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        874,
+        61,
+        1714,
+        981
+      ],
+      "score": 0.9341989755630493
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          874,
+          61,
+          1714,
+          981
+        ],
+        "score": 0.9341989755630493
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        874,
+        61,
+        1714,
+        981
+      ],
+      "score": 0.9341989755630493
+    },
+    "detected_person_count": 1,
+    "frame_number": 748
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        870,
+        50,
+        1716,
+        987
+      ],
+      "score": 0.9294869899749756
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          870,
+          50,
+          1716,
+          987
+        ],
+        "score": 0.9294869899749756
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        870,
+        50,
+        1716,
+        987
+      ],
+      "score": 0.9294869899749756
+    },
+    "detected_person_count": 1,
+    "frame_number": 749
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        873,
+        59,
+        1715,
+        981
+      ],
+      "score": 0.9403142929077148
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          873,
+          59,
+          1715,
+          981
+        ],
+        "score": 0.9403142929077148
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        873,
+        59,
+        1715,
+        981
+      ],
+      "score": 0.9403142929077148
+    },
+    "detected_person_count": 1,
+    "frame_number": 750
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        874,
+        62,
+        1715,
+        980
+      ],
+      "score": 0.9358267784118652
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          874,
+          62,
+          1715,
+          980
+        ],
+        "score": 0.9358267784118652
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        874,
+        62,
+        1715,
+        980
+      ],
+      "score": 0.9358267784118652
+    },
+    "detected_person_count": 1,
+    "frame_number": 751
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        863,
+        57,
+        1715,
+        1065
+      ],
+      "score": 0.9359092712402344
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          863,
+          57,
+          1715,
+          1065
+        ],
+        "score": 0.9359092712402344
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        863,
+        57,
+        1715,
+        1065
+      ],
+      "score": 0.9359092712402344
+    },
+    "detected_person_count": 1,
+    "frame_number": 752
+  },
+  {
+    "case": "no_person",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 0,
+    "all_persons": [],
+    "frame_number": 753
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        862,
+        58,
+        1714,
+        1064
+      ],
+      "score": 0.8875377178192139
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          862,
+          58,
+          1714,
+          1064
+        ],
+        "score": 0.8875377178192139
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        862,
+        58,
+        1714,
+        1064
+      ],
+      "score": 0.8875377178192139
+    },
+    "detected_person_count": 1,
+    "frame_number": 754
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        865,
+        57,
+        1716,
+        1067
+      ],
+      "score": 0.9308651685714722
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          865,
+          57,
+          1716,
+          1067
+        ],
+        "score": 0.9308651685714722
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        865,
+        57,
+        1716,
+        1067
+      ],
+      "score": 0.9308651685714722
+    },
+    "detected_person_count": 1,
+    "frame_number": 755
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        862,
+        57,
+        1717,
+        1068
+      ],
+      "score": 0.9257988929748535
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          862,
+          57,
+          1717,
+          1068
+        ],
+        "score": 0.9257988929748535
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        862,
+        57,
+        1717,
+        1068
+      ],
+      "score": 0.9257988929748535
+    },
+    "detected_person_count": 1,
+    "frame_number": 756
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        863,
+        57,
+        1719,
+        1067
+      ],
+      "score": 0.9159172773361206
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          863,
+          57,
+          1719,
+          1067
+        ],
+        "score": 0.9159172773361206
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        863,
+        57,
+        1719,
+        1067
+      ],
+      "score": 0.9159172773361206
+    },
+    "detected_person_count": 1,
+    "frame_number": 757
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        880,
+        57,
+        1719,
+        1059
+      ],
+      "score": 0.8798002600669861
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          880,
+          57,
+          1719,
+          1059
+        ],
+        "score": 0.8798002600669861
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        880,
+        57,
+        1719,
+        1059
+      ],
+      "score": 0.8798002600669861
+    },
+    "detected_person_count": 1,
+    "frame_number": 758
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        914,
+        59,
+        1720,
+        1028
+      ],
+      "score": 0.8039160370826721
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          914,
+          59,
+          1720,
+          1028
+        ],
+        "score": 0.8039160370826721
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        914,
+        59,
+        1720,
+        1028
+      ],
+      "score": 0.8039160370826721
+    },
+    "detected_person_count": 1,
+    "frame_number": 759
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        913,
+        56,
+        1722,
+        922
+      ],
+      "score": 0.8196471929550171
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          913,
+          56,
+          1722,
+          922
+        ],
+        "score": 0.8196471929550171
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        913,
+        56,
+        1722,
+        922
+      ],
+      "score": 0.8196471929550171
+    },
+    "detected_person_count": 1,
+    "frame_number": 760
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        920,
+        49,
+        1721,
+        883
+      ],
+      "score": 0.9289448261260986
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          920,
+          49,
+          1721,
+          883
+        ],
+        "score": 0.9289448261260986
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        920,
+        49,
+        1721,
+        883
+      ],
+      "score": 0.9289448261260986
+    },
+    "detected_person_count": 1,
+    "frame_number": 761
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        920,
+        50,
+        1722,
+        877
+      ],
+      "score": 0.9413454532623291
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          920,
+          50,
+          1722,
+          877
+        ],
+        "score": 0.9413454532623291
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        920,
+        50,
+        1722,
+        877
+      ],
+      "score": 0.9413454532623291
+    },
+    "detected_person_count": 1,
+    "frame_number": 762
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        921,
+        51,
+        1723,
+        883
+      ],
+      "score": 0.8796477913856506
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          921,
+          51,
+          1723,
+          883
+        ],
+        "score": 0.8796477913856506
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        921,
+        51,
+        1723,
+        883
+      ],
+      "score": 0.8796477913856506
+    },
+    "detected_person_count": 1,
+    "frame_number": 763
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        921,
+        50,
+        1723,
+        879
+      ],
+      "score": 0.9352753162384033
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          921,
+          50,
+          1723,
+          879
+        ],
+        "score": 0.9352753162384033
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        921,
+        50,
+        1723,
+        879
+      ],
+      "score": 0.9352753162384033
+    },
+    "detected_person_count": 1,
+    "frame_number": 764
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        921,
+        50,
+        1724,
+        884
+      ],
+      "score": 0.838572084903717
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          921,
+          50,
+          1724,
+          884
+        ],
+        "score": 0.838572084903717
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        921,
+        50,
+        1724,
+        884
+      ],
+      "score": 0.838572084903717
+    },
+    "detected_person_count": 1,
+    "frame_number": 765
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        921,
+        51,
+        1723,
+        885
+      ],
+      "score": 0.898826539516449
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          921,
+          51,
+          1723,
+          885
+        ],
+        "score": 0.898826539516449
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        921,
+        51,
+        1723,
+        885
+      ],
+      "score": 0.898826539516449
+    },
+    "detected_person_count": 1,
+    "frame_number": 766
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        921,
+        50,
+        1723,
+        883
+      ],
+      "score": 0.8973951935768127
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          921,
+          50,
+          1723,
+          883
+        ],
+        "score": 0.8973951935768127
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        921,
+        50,
+        1723,
+        883
+      ],
+      "score": 0.8973951935768127
+    },
+    "detected_person_count": 1,
+    "frame_number": 767
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        922,
+        50,
+        1723,
+        881
+      ],
+      "score": 0.9242016673088074
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          922,
+          50,
+          1723,
+          881
+        ],
+        "score": 0.9242016673088074
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        922,
+        50,
+        1723,
+        881
+      ],
+      "score": 0.9242016673088074
+    },
+    "detected_person_count": 1,
+    "frame_number": 768
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        921,
+        49,
+        1723,
+        881
+      ],
+      "score": 0.8883281350135803
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          921,
+          49,
+          1723,
+          881
+        ],
+        "score": 0.8883281350135803
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        921,
+        49,
+        1723,
+        881
+      ],
+      "score": 0.8883281350135803
+    },
+    "detected_person_count": 1,
+    "frame_number": 769
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        922,
+        52,
+        1723,
+        881
+      ],
+      "score": 0.9237973093986511
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          922,
+          52,
+          1723,
+          881
+        ],
+        "score": 0.9237973093986511
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        922,
+        52,
+        1723,
+        881
+      ],
+      "score": 0.9237973093986511
+    },
+    "detected_person_count": 1,
+    "frame_number": 770
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        922,
+        52,
+        1723,
+        883
+      ],
+      "score": 0.8777170777320862
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          922,
+          52,
+          1723,
+          883
+        ],
+        "score": 0.8777170777320862
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        922,
+        52,
+        1723,
+        883
+      ],
+      "score": 0.8777170777320862
+    },
+    "detected_person_count": 1,
+    "frame_number": 771
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        921,
+        53,
+        1723,
+        883
+      ],
+      "score": 0.8506785035133362
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          921,
+          53,
+          1723,
+          883
+        ],
+        "score": 0.8506785035133362
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        921,
+        53,
+        1723,
+        883
+      ],
+      "score": 0.8506785035133362
+    },
+    "detected_person_count": 1,
+    "frame_number": 772
+  },
+  {
+    "case": "no_person",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 0,
+    "all_persons": [],
+    "frame_number": 773
+  },
+  {
+    "case": "no_person",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 0,
+    "all_persons": [],
+    "frame_number": 774
+  },
+  {
+    "case": "no_person",
+    "sub_case": "object_focus",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 0,
+    "all_persons": [],
+    "frame_number": 775
+  },
+  {
+    "case": "no_person",
+    "sub_case": "object_focus",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 0,
+    "all_persons": [],
+    "frame_number": 776
+  },
+  {
+    "case": "no_person",
+    "sub_case": "object_focus",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 1,
+    "all_persons": [
+      {
+        "bbox": [
+          925,
+          54,
+          1724,
+          884
+        ],
+        "score": 0.8468019962310791
+      }
+    ],
+    "frame_number": 777
+  },
+  {
+    "case": "no_person",
+    "sub_case": "object_focus",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 1,
+    "all_persons": [
+      {
+        "bbox": [
+          926,
+          54,
+          1723,
+          881
+        ],
+        "score": 0.8568016290664673
+      }
+    ],
+    "frame_number": 778
+  },
+  {
+    "case": "no_person",
+    "sub_case": "object_focus",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 0,
+    "all_persons": [],
+    "frame_number": 779
+  },
+  {
+    "case": "no_person",
+    "sub_case": "object_focus",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 0,
+    "all_persons": [],
+    "frame_number": 780
+  },
+  {
+    "case": "no_person",
+    "sub_case": "object_focus",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 0,
+    "all_persons": [],
+    "frame_number": 781
+  },
+  {
+    "case": "no_person",
+    "sub_case": "object_focus",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 1,
+    "all_persons": [
+      {
+        "bbox": [
+          925,
+          51,
+          1723,
+          882
+        ],
+        "score": 0.8891781568527222
+      }
+    ],
+    "frame_number": 782
+  },
+  {
+    "case": "no_person",
+    "sub_case": "object_focus",
+    "environment": "indoor",
+    "editorial_tags": {},
+    "detected_person_count": 1,
+    "all_persons": [
+      {
+        "bbox": [
+          924,
+          53,
+          1722,
+          876
+        ],
+        "score": 0.938293993473053
+      }
+    ],
+    "frame_number": 783
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        923,
+        53,
+        1722,
+        881
+      ],
+      "score": 0.9255169630050659
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          923,
+          53,
+          1722,
+          881
+        ],
+        "score": 0.9255169630050659
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        923,
+        53,
+        1722,
+        881
+      ],
+      "score": 0.9255169630050659
+    },
+    "detected_person_count": 1,
+    "frame_number": 784
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        924,
+        55,
+        1722,
+        877
+      ],
+      "score": 0.9434071183204651
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          924,
+          55,
+          1722,
+          877
+        ],
+        "score": 0.9434071183204651
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        924,
+        55,
+        1722,
+        877
+      ],
+      "score": 0.9434071183204651
+    },
+    "detected_person_count": 1,
+    "frame_number": 785
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        923,
+        55,
+        1721,
+        876
+      ],
+      "score": 0.9418997168540955
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          923,
+          55,
+          1721,
+          876
+        ],
+        "score": 0.9418997168540955
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        923,
+        55,
+        1721,
+        876
+      ],
+      "score": 0.9418997168540955
+    },
+    "detected_person_count": 1,
+    "frame_number": 786
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        922,
+        53,
+        1721,
+        881
+      ],
+      "score": 0.9037543535232544
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          922,
+          53,
+          1721,
+          881
+        ],
+        "score": 0.9037543535232544
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        922,
+        53,
+        1721,
+        881
+      ],
+      "score": 0.9037543535232544
+    },
+    "detected_person_count": 1,
+    "frame_number": 787
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        923,
+        54,
+        1721,
+        879
+      ],
+      "score": 0.9404945969581604
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          923,
+          54,
+          1721,
+          879
+        ],
+        "score": 0.9404945969581604
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        923,
+        54,
+        1721,
+        879
+      ],
+      "score": 0.9404945969581604
+    },
+    "detected_person_count": 1,
+    "frame_number": 788
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        923,
+        54,
+        1720,
+        877
+      ],
+      "score": 0.9443061947822571
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          923,
+          54,
+          1720,
+          877
+        ],
+        "score": 0.9443061947822571
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        923,
+        54,
+        1720,
+        877
+      ],
+      "score": 0.9443061947822571
+    },
+    "detected_person_count": 1,
+    "frame_number": 789
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        923,
+        53,
+        1720,
+        878
+      ],
+      "score": 0.9419469237327576
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          923,
+          53,
+          1720,
+          878
+        ],
+        "score": 0.9419469237327576
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        923,
+        53,
+        1720,
+        878
+      ],
+      "score": 0.9419469237327576
+    },
+    "detected_person_count": 1,
+    "frame_number": 790
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        923,
+        54,
+        1720,
+        876
+      ],
+      "score": 0.9433115124702454
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          923,
+          54,
+          1720,
+          876
+        ],
+        "score": 0.9433115124702454
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        923,
+        54,
+        1720,
+        876
+      ],
+      "score": 0.9433115124702454
+    },
+    "detected_person_count": 1,
+    "frame_number": 791
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        922,
+        54,
+        1720,
+        875
+      ],
+      "score": 0.9448124170303345
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          922,
+          54,
+          1720,
+          875
+        ],
+        "score": 0.9448124170303345
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        922,
+        54,
+        1720,
+        875
+      ],
+      "score": 0.9448124170303345
+    },
+    "detected_person_count": 1,
+    "frame_number": 792
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        922,
+        54,
+        1720,
+        876
+      ],
+      "score": 0.9423578977584839
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          922,
+          54,
+          1720,
+          876
+        ],
+        "score": 0.9423578977584839
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        922,
+        54,
+        1720,
+        876
+      ],
+      "score": 0.9423578977584839
+    },
+    "detected_person_count": 1,
+    "frame_number": 793
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        921,
+        54,
+        1720,
+        877
+      ],
+      "score": 0.9425479769706726
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          921,
+          54,
+          1720,
+          877
+        ],
+        "score": 0.9425479769706726
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        921,
+        54,
+        1720,
+        877
+      ],
+      "score": 0.9425479769706726
+    },
+    "detected_person_count": 1,
+    "frame_number": 794
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        920,
+        52,
+        1720,
+        878
+      ],
+      "score": 0.9382885098457336
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          920,
+          52,
+          1720,
+          878
+        ],
+        "score": 0.9382885098457336
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        920,
+        52,
+        1720,
+        878
+      ],
+      "score": 0.9382885098457336
+    },
+    "detected_person_count": 1,
+    "frame_number": 795
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        919,
+        53,
+        1720,
+        881
+      ],
+      "score": 0.93330979347229
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          919,
+          53,
+          1720,
+          881
+        ],
+        "score": 0.93330979347229
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        919,
+        53,
+        1720,
+        881
+      ],
+      "score": 0.93330979347229
+    },
+    "detected_person_count": 1,
+    "frame_number": 796
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        919,
+        53,
+        1720,
+        877
+      ],
+      "score": 0.9359331727027893
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          919,
+          53,
+          1720,
+          877
+        ],
+        "score": 0.9359331727027893
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        919,
+        53,
+        1720,
+        877
+      ],
+      "score": 0.9359331727027893
+    },
+    "detected_person_count": 1,
+    "frame_number": 797
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        919,
+        52,
+        1720,
+        879
+      ],
+      "score": 0.9256359338760376
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          919,
+          52,
+          1720,
+          879
+        ],
+        "score": 0.9256359338760376
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        919,
+        52,
+        1720,
+        879
+      ],
+      "score": 0.9256359338760376
+    },
+    "detected_person_count": 1,
+    "frame_number": 798
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        919,
+        53,
+        1720,
+        881
+      ],
+      "score": 0.9281986951828003
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          919,
+          53,
+          1720,
+          881
+        ],
+        "score": 0.9281986951828003
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        919,
+        53,
+        1720,
+        881
+      ],
+      "score": 0.9281986951828003
+    },
+    "detected_person_count": 1,
+    "frame_number": 799
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        919,
+        54,
+        1719,
+        879
+      ],
+      "score": 0.9404041171073914
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          919,
+          54,
+          1719,
+          879
+        ],
+        "score": 0.9404041171073914
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        919,
+        54,
+        1719,
+        879
+      ],
+      "score": 0.9404041171073914
+    },
+    "detected_person_count": 1,
+    "frame_number": 800
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        920,
+        54,
+        1719,
+        878
+      ],
+      "score": 0.9419293403625488
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          920,
+          54,
+          1719,
+          878
+        ],
+        "score": 0.9419293403625488
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        920,
+        54,
+        1719,
+        878
+      ],
+      "score": 0.9419293403625488
+    },
+    "detected_person_count": 1,
+    "frame_number": 801
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        920,
+        54,
+        1719,
+        881
+      ],
+      "score": 0.9375647306442261
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          920,
+          54,
+          1719,
+          881
+        ],
+        "score": 0.9375647306442261
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        920,
+        54,
+        1719,
+        881
+      ],
+      "score": 0.9375647306442261
+    },
+    "detected_person_count": 1,
+    "frame_number": 802
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        919,
+        53,
+        1718,
+        880
+      ],
+      "score": 0.9401339888572693
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          919,
+          53,
+          1718,
+          880
+        ],
+        "score": 0.9401339888572693
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        919,
+        53,
+        1718,
+        880
+      ],
+      "score": 0.9401339888572693
+    },
+    "detected_person_count": 1,
+    "frame_number": 803
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        918,
+        53,
+        1718,
+        881
+      ],
+      "score": 0.9373282790184021
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          918,
+          53,
+          1718,
+          881
+        ],
+        "score": 0.9373282790184021
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        918,
+        53,
+        1718,
+        881
+      ],
+      "score": 0.9373282790184021
+    },
+    "detected_person_count": 1,
+    "frame_number": 804
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        918,
+        54,
+        1718,
+        878
+      ],
+      "score": 0.946418821811676
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          918,
+          54,
+          1718,
+          878
+        ],
+        "score": 0.946418821811676
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        918,
+        54,
+        1718,
+        878
+      ],
+      "score": 0.946418821811676
+    },
+    "detected_person_count": 1,
+    "frame_number": 805
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        918,
+        52,
+        1718,
+        880
+      ],
+      "score": 0.9459410309791565
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          918,
+          52,
+          1718,
+          880
+        ],
+        "score": 0.9459410309791565
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        918,
+        52,
+        1718,
+        880
+      ],
+      "score": 0.9459410309791565
+    },
+    "detected_person_count": 1,
+    "frame_number": 806
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        918,
+        49,
+        1718,
+        881
+      ],
+      "score": 0.9393569827079773
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          918,
+          49,
+          1718,
+          881
+        ],
+        "score": 0.9393569827079773
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        918,
+        49,
+        1718,
+        881
+      ],
+      "score": 0.9393569827079773
+    },
+    "detected_person_count": 1,
+    "frame_number": 807
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        917,
+        50,
+        1718,
+        884
+      ],
+      "score": 0.9383682012557983
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          917,
+          50,
+          1718,
+          884
+        ],
+        "score": 0.9383682012557983
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        917,
+        50,
+        1718,
+        884
+      ],
+      "score": 0.9383682012557983
+    },
+    "detected_person_count": 1,
+    "frame_number": 808
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        917,
+        50,
+        1717,
+        879
+      ],
+      "score": 0.9471068978309631
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          917,
+          50,
+          1717,
+          879
+        ],
+        "score": 0.9471068978309631
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        917,
+        50,
+        1717,
+        879
+      ],
+      "score": 0.9471068978309631
+    },
+    "detected_person_count": 1,
+    "frame_number": 809
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        917,
+        52,
+        1718,
+        877
+      ],
+      "score": 0.9479631185531616
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          917,
+          52,
+          1718,
+          877
+        ],
+        "score": 0.9479631185531616
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        917,
+        52,
+        1718,
+        877
+      ],
+      "score": 0.9479631185531616
+    },
+    "detected_person_count": 1,
+    "frame_number": 810
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        917,
+        53,
+        1718,
+        876
+      ],
+      "score": 0.9471631050109863
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          917,
+          53,
+          1718,
+          876
+        ],
+        "score": 0.9471631050109863
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        917,
+        53,
+        1718,
+        876
+      ],
+      "score": 0.9471631050109863
+    },
+    "detected_person_count": 1,
+    "frame_number": 811
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        918,
+        54,
+        1718,
+        876
+      ],
+      "score": 0.9451256394386292
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          918,
+          54,
+          1718,
+          876
+        ],
+        "score": 0.9451256394386292
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        918,
+        54,
+        1718,
+        876
+      ],
+      "score": 0.9451256394386292
+    },
+    "detected_person_count": 1,
+    "frame_number": 812
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        919,
+        53,
+        1718,
+        876
+      ],
+      "score": 0.9457827806472778
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          919,
+          53,
+          1718,
+          876
+        ],
+        "score": 0.9457827806472778
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        919,
+        53,
+        1718,
+        876
+      ],
+      "score": 0.9457827806472778
+    },
+    "detected_person_count": 1,
+    "frame_number": 813
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        919,
+        54,
+        1718,
+        877
+      ],
+      "score": 0.9456982016563416
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          919,
+          54,
+          1718,
+          877
+        ],
+        "score": 0.9456982016563416
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        919,
+        54,
+        1718,
+        877
+      ],
+      "score": 0.9456982016563416
+    },
+    "detected_person_count": 1,
+    "frame_number": 814
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        919,
+        54,
+        1718,
+        877
+      ],
+      "score": 0.946768045425415
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          919,
+          54,
+          1718,
+          877
+        ],
+        "score": 0.946768045425415
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        919,
+        54,
+        1718,
+        877
+      ],
+      "score": 0.946768045425415
+    },
+    "detected_person_count": 1,
+    "frame_number": 815
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        919,
+        53,
+        1718,
+        876
+      ],
+      "score": 0.9468308687210083
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          919,
+          53,
+          1718,
+          876
+        ],
+        "score": 0.9468308687210083
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        919,
+        53,
+        1718,
+        876
+      ],
+      "score": 0.9468308687210083
+    },
+    "detected_person_count": 1,
+    "frame_number": 816
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        920,
+        53,
+        1718,
+        876
+      ],
+      "score": 0.9469243884086609
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          920,
+          53,
+          1718,
+          876
+        ],
+        "score": 0.9469243884086609
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        920,
+        53,
+        1718,
+        876
+      ],
+      "score": 0.9469243884086609
+    },
+    "detected_person_count": 1,
+    "frame_number": 817
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        920,
+        53,
+        1718,
+        877
+      ],
+      "score": 0.9447504281997681
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          920,
+          53,
+          1718,
+          877
+        ],
+        "score": 0.9447504281997681
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        920,
+        53,
+        1718,
+        877
+      ],
+      "score": 0.9447504281997681
+    },
+    "detected_person_count": 1,
+    "frame_number": 818
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        921,
+        54,
+        1719,
+        876
+      ],
+      "score": 0.9464977383613586
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          921,
+          54,
+          1719,
+          876
+        ],
+        "score": 0.9464977383613586
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        921,
+        54,
+        1719,
+        876
+      ],
+      "score": 0.9464977383613586
+    },
+    "detected_person_count": 1,
+    "frame_number": 819
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        921,
+        54,
+        1719,
+        878
+      ],
+      "score": 0.940675675868988
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          921,
+          54,
+          1719,
+          878
+        ],
+        "score": 0.940675675868988
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        921,
+        54,
+        1719,
+        878
+      ],
+      "score": 0.940675675868988
+    },
+    "detected_person_count": 1,
+    "frame_number": 820
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        922,
+        54,
+        1719,
+        877
+      ],
+      "score": 0.9418375492095947
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          922,
+          54,
+          1719,
+          877
+        ],
+        "score": 0.9418375492095947
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        922,
+        54,
+        1719,
+        877
+      ],
+      "score": 0.9418375492095947
+    },
+    "detected_person_count": 1,
+    "frame_number": 821
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        922,
+        55,
+        1720,
+        875
+      ],
+      "score": 0.9420227408409119
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          922,
+          55,
+          1720,
+          875
+        ],
+        "score": 0.9420227408409119
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        922,
+        55,
+        1720,
+        875
+      ],
+      "score": 0.9420227408409119
+    },
+    "detected_person_count": 1,
+    "frame_number": 822
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        876,
+        64,
+        1718,
+        1016
+      ],
+      "score": 0.8933640718460083
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          876,
+          64,
+          1718,
+          1016
+        ],
+        "score": 0.8933640718460083
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        876,
+        64,
+        1718,
+        1016
+      ],
+      "score": 0.8933640718460083
+    },
+    "detected_person_count": 1,
+    "frame_number": 823
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        869,
+        61,
+        1717,
+        1060
+      ],
+      "score": 0.917664110660553
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          869,
+          61,
+          1717,
+          1060
+        ],
+        "score": 0.917664110660553
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        869,
+        61,
+        1717,
+        1060
+      ],
+      "score": 0.917664110660553
+    },
+    "detected_person_count": 1,
+    "frame_number": 824
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        869,
+        62,
+        1717,
+        1055
+      ],
+      "score": 0.9105985760688782
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          869,
+          62,
+          1717,
+          1055
+        ],
+        "score": 0.9105985760688782
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        869,
+        62,
+        1717,
+        1055
+      ],
+      "score": 0.9105985760688782
+    },
+    "detected_person_count": 1,
+    "frame_number": 825
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        871,
+        63,
+        1717,
+        1045
+      ],
+      "score": 0.9053898453712463
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          871,
+          63,
+          1717,
+          1045
+        ],
+        "score": 0.9053898453712463
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        871,
+        63,
+        1717,
+        1045
+      ],
+      "score": 0.9053898453712463
+    },
+    "detected_person_count": 1,
+    "frame_number": 826
+  },
+  {
+    "case": "one_person",
+    "environment": "indoor",
+    "person": {
+      "bbox": [
+        1526,
+        270,
+        1918,
+        976
+      ],
+      "score": 0.9396570324897766
+    },
+    "all_persons": [
+      {
+        "bbox": [
+          1526,
+          270,
+          1918,
+          976
+        ],
+        "score": 0.9396570324897766
+      },
+      {
+        "bbox": [
+          351,
+          129,
+          977,
+          980
+        ],
+        "score": 0.9116462469100952
+      }
+    ],
+    "editorial_tags": {},
+    "editorial_summary": "",
+    "_best_person": {
+      "bbox": [
+        1526,
+        270,
+        1918,
+        976
+      ],
+      "score": 0.9396570324897766
+    },
+    "detected_person_count": 2,
+    "frame_number": 827
+  }
+]
